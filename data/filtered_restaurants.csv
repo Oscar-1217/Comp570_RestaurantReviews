@@ -1,0 +1,578 @@
+business_id,name,address,city,type,statut,date_statut
+14729,SUSHI SHOP ILES-DES-SOEURS,7  103A Place Commerce ,Verdun,Restaurant,Ouvert,20110318
+15564,RESTAURANT LA PREMIERE,4622   Rue Verdun ,Verdun,Restaurant,Ouvert,20110505
+134538,CAFE MAKKONDO,8614   Rue Centrale ,LaSalle,Casse-croûte,Ouvert,20260521
+50049,CHEZ LEVEQUE,1030   Avenue Laurier Ouest,Outremont,Restaurant,Ouvert,19940410
+6037,LES ILES EN VILLE,5335   Rue Wellington ,Verdun,Restaurant,Ouvert,20090303
+5341,RESTAURANT SUN HENG,6349   Boulevard Léger ,Montréal-Nord,Restaurant,Ouvert,19940614
+62019,SCORES ROTISSERIE BBQ ET COTES LEVEES,8520   Boulevard Newman ,LaSalle,Restaurant,Ouvert,19930415
+3573,TIM HORTONS #2343,7500  65 #A Boulevard Galeries-d'Anjou ,Anjou,Restaurant service rapide,Ouvert,20021106
+11773,SUBWAY OUTREMONT,1452   Avenue Van Horne ,Outremont,Restaurant service rapide,Ouvert,20091007
+68201,DAIRY QUEEN,3210   Boulevard Saint-Joseph ,Lachine,Restaurant service rapide,Ouvert,19930413
+5287,RESTAURANT PIZZERIA MAMMINA,4972   Boulevard Léger ,Montréal-Nord,Restaurant,Ouvert,20101126
+50008,LESTER CHARCUTERIE ET VIANDE FUMEE,1057   Avenue Bernard ,Outremont,Restaurant,Ouvert,19930531
+62321,CASA GRECQUE,7218   Boulevard Newman ,LaSalle,Restaurant,Ouvert,19930203
+1932,RUMI CAFE,5198   Rue Hutchison ,Outremont,Restaurant,Ouvert,20011220
+60240,CHEZ JACKIE ET FRANCE S.E.N.C.,4609   Rue Bannantyne ,Verdun,Restaurant,Ouvert,19930514
+60137,CHEVALIER BLANC RESTO-BAR,4201   Rue Verdun ,Verdun,Restaurant,Ouvert,19930113
+68307,CENTRE COMMUNAUTAIRE LETTON DE MONTREAL,3955   Rue Provost ,Lachine,Casse-croûte,Ouvert,19930713
+3577,RESTAURANT LA MAISON KUM MON,5047   Boulevard Henri-Bourassa Est,Montréal-Nord,Restaurant,Ouvert,20211019
+3708,MAISON DES JEUNES D'OUTREMONT,530   Avenue Querbes ,Outremont,Casse-croûte,Ouvert,20021120
+6361,RESTAURANT IL FORNETTO,1900  1900 Boulevard Saint-Joseph ,Lachine,Restaurant,Ouvert,20090117
+8702,RESTAURANT EL MESON,1678   Boulevard Saint-Joseph ,Lachine,Restaurant,Ouvert,20090223
+2601,RESTAURANT CRESCENDO,5150   Boulevard LaSalle ,Verdun,Restaurant,Ouvert,20020604
+1998,RESTAURANT LEMEAC,1045   Avenue Laurier Ouest,Outremont,Restaurant,Ouvert,20020116
+7506,RESTO LE DOME,1411   Rue Lapierre ,LaSalle,Casse-croûte,Ouvert,20230123
+48406,RESTAURANT VIA,4711   Rue Amiens ,Montréal-Nord,Restaurant,Ouvert,19930217
+62566,RESTAURANT DANI PIZZERIA,7669   Rue Centrale ,LaSalle,Restaurant,Ouvert,19930511
+5639,RESTAURANT A & W ANJOU,7600   Rue Béclard ,Anjou,Restaurant service rapide,Ouvert,20100408
+4043,RESTAURANT AL-RAWCHE,4953   Boulevard Henri-Bourassa Est,Montréal-Nord,Restaurant service rapide,Ouvert,20030210
+44157,SUBWAY GALERIES D'ANJOU,7999  F-001 Boulevard Galeries-d'Anjou ,Anjou,Restaurant service rapide,Ouvert,19930204
+68310,ASS. BÉNÉV. DU CENTRE HÉB. LACHINE (CHSLD LACHINE),650   Place Accueil ,Lachine,Casse-croûte,Ouvert,20060308
+68002,LA THEIERE THE TEAPOT,2901   Boulevard Saint-Joseph ,Lachine,Restaurant,Ouvert,19930617
+60563,LA FABR. DE LA PAROISSE DE N-DAME LOURDE,4949   Rue Verdun ,Verdun,Casse-croûte,Ouvert,20190507
+60565,MILAN RESTAURANT,5055   Rue Verdun ,Verdun,Restaurant,Ouvert,20210607
+60516,SALLE DE QUILLES BANNANTYNE INC.,5146   Rue Bannantyne ,Verdun,Restaurant,Ouvert,19930127
+62347,RESTAURANT AU PARADIS DES ILES,8080   Boulevard Newman ,LaSalle,Restaurant,Ouvert,19930205
+60094,MOUVEMENT SOCIAL MADELINOT INC.,3690   Rue Wellington ,Verdun,Restaurant,Ouvert,19930609
+68135,EXPRESS O CAFE,1015   Rue Provost ,Lachine,Restaurant,Ouvert,20240613
+62194,PIZZERIA MANZO,1033   Avenue 90e ,LaSalle,Restaurant service rapide,Ouvert,19930429
+62088,KOJAX SOUFLAKI,7077  303 Boulevard Newman ,LaSalle,Restaurant service rapide,Ouvert,19930215
+4848,PIZZERIA NO 900 (BERNARD),1248   Avenue Bernard ,Outremont,Restaurant,Ouvert,20150609
+62139,LA CAGE AUX SPORTS,7077  150 Boulevard Newman ,LaSalle,Restaurant,Ouvert,20220520
+60622,RESTAURANT WOODLAND,5443   Rue Wellington ,Verdun,Restaurant,Ouvert,20181203
+11892,BAR CAFE LEGENDES,10215   Boulevard Pie-IX ,Montréal-Nord,Casse-croûte,Ouvert,20091015
+68087,RESTAURANT TRANS-CANADA,880   Rue Notre-Dame ,Lachine,Restaurant,Ouvert,19930608
+60217,MC DONALD,4300   Boulevard LaSalle ,Verdun,Restaurant service rapide,Ouvert,19930804
+60040,PIZZERIA TREVI INC.,800   Rue Église ,Verdun,Restaurant,Ouvert,19930517
+60133,PIERRETTE PATATES ENR.,3900   Rue Verdun ,Verdun,Restaurant,Ouvert,19930108
+13681,RESTAURANT BATON ROUGE SUITE 233,7999  L001S Boulevard Galeries-d'Anjou ,Anjou,Restaurant,Ouvert,19981110
+44092,PIZZA SCAGLIONE,7500  20 Boulevard Galeries-d'Anjou ,Anjou,Restaurant service rapide,Ouvert,19930317
+2105,COMITE ETUDIANT ECOLE LA RELANCE,7741   Avenue Ronceray ,Anjou,Casse-croûte,Ouvert,20130404
+3544,SUSHI YEN,1368   Avenue Van Horne ,Outremont,Restaurant service rapide,Ouvert,20050131
+44040,PLACE TEVERE,7999  F-012 Boulevard Galeries-d'Anjou ,Anjou,Restaurant service rapide,Ouvert,20191001
+44150,DIC ANN'S,6110   Boulevard Louis-H.-La Fontaine ,Anjou,Restaurant service rapide,Ouvert,19940204
+1535,SUBWAY METROPOLITAIN,9201  400 Boulevard Métropolitain Est,Anjou,Restaurant service rapide,Ouvert,20041004
+10392,RESTAURANT RIVENTINO,7   Avenue 8e ,LaSalle,Restaurant,Ouvert,20100901
+7827,TIM HORTONS,8390   Boulevard Newman ,LaSalle,Casse-croûte,Ouvert,20150610
+48133,RESTAURANT FOREST,10567   Boulevard Pie-IX ,Montréal-Nord,Restaurant,Ouvert,19970508
+10727,TIM HORTONS,8080   Boulevard Champlain ,LaSalle,Restaurant service rapide,Ouvert,19970305
+48283,RESTAURANT CAFE CALYPSO,4801   Rue Forest ,Montréal-Nord,Restaurant,Ouvert,19930317
+48146,(REST. SEHIA) DIC ANN'S,10910   Boulevard Pie-IX ,Montréal-Nord,Restaurant service rapide,Ouvert,19900801
+11105,VILLA MADINA,7500  23 Boulevard Galeries-d'Anjou ,Anjou,Restaurant service rapide,Ouvert,19970501
+10457,CAFE PINO RESTO BAR,4317   Rue Wellington ,Verdun,Restaurant,Ouvert,19961209
+5914,TIM HORTONS,7295   Boulevard Galeries-d'Anjou ,Anjou,Restaurant service rapide,Ouvert,20051006
+5631,L'ORIGINAL PEDDLERS BAR GRILLADES REST.,7500   Boulevard Newman ,LaSalle,Restaurant,Ouvert,19940824
+1933,THAI EXPRESS,7999   Boulevard Galeries-d'Anjou ,Anjou,Restaurant service rapide,Ouvert,20081203
+66840,POUTINE LAFLEUR,3665   Rue Wellington ,Verdun,Restaurant service rapide,Ouvert,20080914
+9270,C. COMMUNAUTAIRE POUR AINES DE VERDUN,4501  125 Rue Bannantyne ,Verdun,Casse-croûte,Ouvert,20240719
+2060,BINGO LACHINE,2005   Rue Saint-Antoine ,Lachine,Casse-croûte,Ouvert,20041029
+7794,ST-WILLIBRORD PARISH,320   Rue Rielle ,Verdun,Restaurant,Ouvert,20210121
+6826,RESTAURANT EGGSQUIS,7401  360 Boulevard Newman ,LaSalle,Restaurant,Ouvert,20051220
+6677,"VILLA DES MARCHANDS INC. (HOLIDAY INN AEROPORT DEJEUNER, SOUPER))",10888  10888 Chemin Côte-de-Liesse ,Lachine,Casse-croûte,Ouvert,20240807
+419,RESTAURANT EGGSQUIS,2780   Rue Remembrance ,Lachine,Restaurant,Ouvert,20040825
+7027,RESTAURANT MC DONALD,10333   Boulevard Pie-IX ,Montréal-Nord,Restaurant service rapide,Ouvert,20090213
+12176,FROMAGERIE LA CAMPAGNOLA (CAMP'S),1708   Avenue Dollard ,LaSalle,Restaurant,Ouvert,19971211
+14659,RESTAURANT AMIR,38  3 Place Commerce ,Verdun,Restaurant service rapide,Ouvert,19991103
+6074,SUBWAY PIE IX #14720,10716   Boulevard Pie-IX ,Montréal-Nord,Restaurant service rapide,Ouvert,20051019
+8411,BOCCI DELI,1756   Avenue Dollard ,LaSalle,Restaurant,Ouvert,20200730
+62232,SALLE DE QUILLES LASALLE,1277   Boulevard Shevchenko ,LaSalle,Restaurant service rapide,Ouvert,19930302
+12915,SUBWAY,7077  306 Boulevard Newman ,LaSalle,Restaurant service rapide,Ouvert,19980602
+102289,THAI EXPRESS  LES HALLES D'ANJOU,7500  26A Boulevard Galeries-d'Anjou ,Anjou,Restaurant service rapide,Ouvert,20111013
+9463,CREME CAFE,1   Avenue 8e ,LaSalle,Restaurant,Ouvert,20090626
+101038,STROM SPA,1001   Boulevard Forêt ,Verdun,Restaurant,Ouvert,20110517
+13639,MAISON DU EGG ROLL & LE PAPRIKA,3741   Rue Wellington ,Verdun,Restaurant,Ouvert,20201126
+13640,SUBWAY,7919   Boulevard Newman ,LaSalle,Restaurant,Ouvert,19981026
+8917,BISTRO CAFE LE GARAGE,275   Rue Hickson ,Verdun,Restaurant,Ouvert,19951106
+5109,RESTAURANT L'ACADEMIE ANJOU,7275   Boulevard Galeries-d'Anjou ,Anjou,Restaurant,Ouvert,20050712
+4293,LA SOCCA,278   Rue Elgar ,Verdun,Restaurant,Ouvert,19940211
+13420,RESTAURANT HARVEY'S #2946,7881   Boulevard Newman ,LaSalle,Restaurant service rapide,Ouvert,19980914
+6300,VEGAS BISTRO,8710   Boulevard Métropolitain Est,Anjou,Casse-croûte,Ouvert,19941021
+3691,TIM HORTONS,8481   Boulevard Newman ,LaSalle,Restaurant,Ouvert,19930603
+9541,LA BELLE PROVINCE,8201   Boulevard Newman ,LaSalle,Restaurant,Ouvert,19960529
+8004,LA POULE EN FEU,8247   Boulevard Métropolitain Est,Anjou,Restaurant,Ouvert,20060508
+3635,RESTAURANT LE BARDECO,605   Rue Notre-Dame ,Lachine,Restaurant,Ouvert,20230412
+110031,RESTAURANT JUMBOS,2255   Avenue 54e ,Lachine,Restaurant,Ouvert,20150210
+100780,BISTRO ENTRE CIEL ET TERRE,750   Rue Église ,Verdun,Restaurant,Ouvert,20110407
+5260,LA BELLE PROVINCE L'AUTHENTIQUE,10710   Boulevard Pie-IX ,Montréal-Nord,Restaurant,Ouvert,20050721
+104483,KOJAX SOUVLAKI,7999  f-010 Boulevard Galeries-d'Anjou ,Anjou,Restaurant,Ouvert,20120920
+103585,TURQUOISE RESTAURANT BOULANGERIE,3662   Rue Fleury Est,Montréal-Nord,Restaurant,Ouvert,20120920
+104307,GOLF ILE DES SOEURS (GOLF EXECUTIF MONTREAL),999   Boulevard Forêt ,Verdun,Restaurant,Ouvert,20230227
+100134,LA BELLE PROVINCE HOTDOGERIE,24   Avenue Saint-Pierre ,Lachine,Restaurant service rapide,Ouvert,20101202
+100164,MANCHU WOK,7999  F-004 Boulevard Galeries-d'Anjou ,Anjou,Restaurant service rapide,Ouvert,20110318
+100270,ZIBO ANJOU,7999  L Boulevard Galeries-d'Anjou ,Anjou,Restaurant,Ouvert,20101222
+100541,RESTAURANT CO BA,1124   Avenue Laurier Ouest,Outremont,Restaurant,Ouvert,20110331
+100924,RESTAURANT EXPRESSION D'ASIE,595   Rue Provost ,Lachine,Restaurant,Ouvert,20111027
+100927,RESTAURANT QUEBERAC,2912   Rue Remembrance ,Lachine,Restaurant,Ouvert,20111024
+100025,PIZZERIA  DA BOLOGNA,5185   Rue Charleroi ,Montréal-Nord,Restaurant,Ouvert,20110113
+103465,(CASSE CROUTE LA FRINGALE) HOPITAL VERDUN #43491,4000   Boulevard LaSalle ,Verdun,Casse-croûte,Ouvert,20120523
+102081,COQ-O-BEC,4201   Rue Bannantyne ,Verdun,Restaurant,Ouvert,20110811
+103131,LES RESTAURANTS LAFLEUR INC.,10800   Chemin Côte-de-Liesse ,Lachine,Restaurant service rapide,Ouvert,20120228
+108486,CASSE-CROUTE BASEBALL,3750   Boulevard Gaétan-Laberge ,Verdun,Casse-croûte,Ouvert,20231109
+108573,SEMOLINA TRAITEUR ET CAFETERIA URBAINE,8500   Boulevard Parkway ,Anjou,Restaurant,Ouvert,20140625
+107431,CANTINHO EXPRESS,5825   Boulevard Henri-Bourassa Est,Montréal-Nord,Restaurant,Ouvert,20140715
+106018,CAFE BISTRO MONDAVI,8637   Avenue Chaumont ,Anjou,Restaurant,Ouvert,20140219
+104776,RESTAURANT KIM,7624   Rue Centrale ,LaSalle,Restaurant,Ouvert,20130528
+105413,THAI EXPRESS,637   Avenue 32e ,Lachine,Restaurant,Ouvert,20130212
+105236,TIM  HORTONS,5   Avenue Saint-Pierre ,Lachine,Restaurant,Ouvert,20130109
+106357,PIZZA ZAPPY,11   Rue Église ,Verdun,Restaurant,Ouvert,20130619
+107186,RESTO BAR LA VERANDA,6363   Boulevard Henri-Bourassa Est,Montréal-Nord,Restaurant,Ouvert,20140610
+105639,AYO RESTAURANT & SERVICE DE TRAITEUR,9001  A Rue Airlie ,LaSalle,Restaurant,Ouvert,20131003
+105644,SUBWAY,7814   Boulevard Champlain ,LaSalle,Restaurant service rapide,Ouvert,20130930
+105688,LES 3 BRASSEURS,7225   Boulevard Galeries-d'Anjou ,Anjou,Restaurant,Ouvert,20130405
+108382,RESTO DE L'ARENA (CENTRE COMMUNAUTAIRE LASALLE),707   Avenue 75e ,LaSalle,Casse-croûte,Ouvert,20180605
+109479,PINO CAFE-BISTRO,4358   Rue Charleroi ,Montréal-Nord,Restaurant,Ouvert,20251202
+109137,BAR LAITIER WELLINGTON,4406   Rue Wellington ,Verdun,Restaurant,Ouvert,20150407
+109566,IL PICENO CAFE BISTRO,1371   Avenue Dollard ,LaSalle,Restaurant,Ouvert,20150116
+109568,RESTAURANT KYOMI,7660   Boulevard Newman ,LaSalle,Restaurant,Ouvert,20141201
+105417,PLAT DE PATE HONG MERE,3795   Rue Wellington ,Verdun,Restaurant,Ouvert,20130503
+105181,LE RESTO QUATTRO,3943   Rue Fleury Est,Montréal-Nord,Restaurant,Ouvert,20121219
+106296,PIZZA PIZZA,4073   Rue Wellington ,Verdun,Restaurant,Ouvert,20130612
+106975,CAFE STARBUCKS,7999  E-029 Boulevard Galeries-d'Anjou ,Anjou,Casse-croûte,Ouvert,20131024
+107679,RESTAURANT RABU SUSHI,7824   Boulevard Champlain ,LaSalle,Restaurant,Ouvert,20140603
+105842,LES ENFANTS TERRIBLES BRASSERIE,209   Rue Rotonde ,Verdun,Restaurant,Ouvert,20140205
+105902,BENELUX VERDUN,4026   Rue Wellington ,Verdun,Restaurant,Ouvert,20131112
+109160,RESTAURANT PIZZA PIZZA,7745   Boulevard Newman ,LaSalle,Restaurant,Ouvert,20141027
+106848,LES DELICES DU PUNJAB,1661   Avenue Dollard ,LaSalle,Restaurant,Ouvert,20131018
+109379,PARC D'AMUSEMENT KIDZILLA FUN,7955   Boulevard Newman ,LaSalle,Casse-croûte,Ouvert,20141114
+107165,LE PETIT SAO-SAO,40  20 Place Commerce ,Verdun,Restaurant,Ouvert,20140220
+111534,RESTAURANT BINGO 2014,5561   Rue Verdun ,Verdun,Restaurant,Ouvert,20151009
+112097,PIZZA 2 POUR 1,3670   Rue Fleury Est,Montréal-Nord,Restaurant,Ouvert,20160201
+112856,RESTAURANT MCDONALD,6140   Boulevard Henri-Bourassa Est,Montréal-Nord,Restaurant service rapide,Ouvert,20160720
+110903,JAMAIQUE CARAIBES STYLE DE LA MAISON,408   Avenue Lafleur ,LaSalle,Restaurant,Ouvert,20150626
+109721,SUBWAY,2944  A Rue Remembrance ,Lachine,Restaurant service rapide,Ouvert,20141211
+109782,RESTAURANT LE SAUCIER (PEARSON ADULT & CAREER CENTRE),8310   Rue George ,LaSalle,Restaurant,Ouvert,20220719
+111461,CAFE DELLA PACE,1002   Avenue Van Horne ,Outremont,Restaurant,Ouvert,20151201
+109962,SUBWAY,2101   Avenue Dollard ,LaSalle,Restaurant,Ouvert,20160504
+111220,FALAFEL ST-JACQUES,345   Rue Saint-Jacques ,Lachine,Restaurant,Ouvert,20150909
+109979,RESTAURANT PALAIS AJIT PALACE,4801   Rue Verdun ,Verdun,Restaurant,Ouvert,20150130
+109642,EDIFICE BOILEAU,1625   Rue Saint-Antoine ,Lachine,Casse-croûte,Ouvert,20150916
+111317,LA BELLE & LA BOEUF BURGER BAR,7999  D015 Boulevard Galeries-d'Anjou ,Anjou,Restaurant,Ouvert,20150825
+111748,DOMINO'S PIZZA,1175   Rue Église ,Verdun,Restaurant,Ouvert,20151028
+111974,RESTAURANT NOUVEAU VERDUN,5001   Rue Verdun ,Verdun,Restaurant,Ouvert,20151126
+111978,DAMAS RESTAURANT,1201   Avenue Van Horne ,Outremont,Restaurant,Ouvert,20160107
+112006,STARBUCKS #25787,8460   Boulevard Newman ,LaSalle,Restaurant,Ouvert,20160113
+112191,ALLO MON COCO,6817   Boulevard Newman ,LaSalle,Restaurant,Ouvert,20160310
+112252,MARCHE IRMA,4985   Boulevard Léger ,Montréal-Nord,Casse-croûte,Ouvert,20160108
+121928,RESTAURANT BURGER KING #14554,6150   Boulevard Henri-Bourassa Est,Montréal-Nord,Restaurant service rapide,Ouvert,20200821
+112522,COIFFURE LE CARTIER,1562 A  Avenue Van Horne ,Outremont,Restaurant,Ouvert,20160301
+113718,GRILLADES POULET ROUGE,7077  1370 Boulevard Newman ,LaSalle,Restaurant service rapide,Ouvert,20160721
+114009,LOUNGE TAORMINA RESTAURANT ITALIEN,2530   Boulevard Saint-Joseph ,Lachine,Restaurant,Ouvert,20160923
+113057,RESTAURANT NOUVEAU CHAUMONT,8621   Avenue Chaumont ,Anjou,Restaurant,Ouvert,20160606
+114167,RESTAURANT MISOYA,406   Avenue Lafleur ,LaSalle,Restaurant,Ouvert,20170118
+126513,LES ENFANTS TERRIBLES (LOCAL PRÉPARATION BROSSARD),209   Rue Rotonde ,Verdun,Restaurant,Ouvert,20230803
+110546,RESTAURANT BEN & FLORENTINE,7160   Rue Bombardier ,Anjou,Restaurant,Ouvert,20150709
+110871,MAISON DE THE CHA NOIR,4611   Rue Wellington ,Verdun,Casse-croûte,Ouvert,20150728
+109633,SUBWAY,4650   Rue Verdun ,Verdun,Restaurant,Ouvert,20150204
+110696,CENTRALE BERGHAM & CHICKOO'S HENRI-BOURASSA,5626   Boulevard Henri-Bourassa Est,Montréal-Nord,Restaurant,Ouvert,20150529
+110360,CHEZ BOSS ET FILS,3610   Rue Wellington ,Verdun,Restaurant,Ouvert,20150618
+111236,CAFE CHOCO-LATTE,1870 A  Avenue Dollard ,LaSalle,Restaurant,Ouvert,20160120
+111610,RESTAURANT PHO BAC,4707   Rue Wellington ,Verdun,Restaurant,Ouvert,20151019
+134270,MAISON CAFE LASALLE INC.,1672   Avenue Dollard ,LaSalle,Casse-croûte,Ouvert,20260318
+112176,ROTISSERIE EXPRESS VERDUN ( ST HUBERT -HARVEY'S),4120   Boulevard LaSalle ,Verdun,Restaurant,Ouvert,20160121
+113049,VALENTINE CARREFOUR ANGRIGNON,7077  252 Boulevard Newman ,LaSalle,Restaurant service rapide,Ouvert,20160531
+113462,GOUTER CARAIBES,10795   Boulevard Pie-IX ,Montréal-Nord,Restaurant,Ouvert,20160617
+111632,RESTAURANT FLAP FLAP,5808   Rue Charleroi ,Montréal-Nord,Restaurant,Ouvert,20151002
+116924,RESTAURANT BOUSTAN,4912   Rue Wellington ,Verdun,Restaurant,Ouvert,20171214
+116873,BRULERIE BALANCE,1100   Rue Église ,Verdun,Restaurant,Ouvert,20180313
+115900,PIZZA HUT,10400   Boulevard Pie-IX ,Montréal-Nord,Restaurant,Ouvert,20171108
+115901,CLUB DE GOLF METROPOLITAIN ANJOU  (CABANE EXTERIEURE),9555   Boulevard Golf ,Anjou,Casse-croûte,Ouvert,20170721
+116154,TIM HORTONS,10433   Boulevard Pie-IX ,Montréal-Nord,Restaurant,Ouvert,20171108
+117026,RESTAURANT DOAN,1356   Avenue Van Horne ,Outremont,Restaurant,Ouvert,20180115
+117221,PHAT GRILL EXPRESS,4316   Boulevard Henri-Bourassa Est,Montréal-Nord,Restaurant,Ouvert,20180228
+115803,TIM HORTONS #100,2525   Rue Victoria ,Lachine,Restaurant service rapide,Ouvert,20170627
+117175,RESTAURANT DEJEUNER LA TERRASSE,5077   Rue Bannantyne ,Verdun,Restaurant,Ouvert,20180411
+116481,RESTAURANT LES STREET MONKEYS,3625   Rue Wellington ,Verdun,Restaurant,Ouvert,20180426
+114978,DOUBLE PIZZA-CHARLEROI,4960   Rue Charleroi ,Montréal-Nord,Restaurant service rapide,Ouvert,20170915
+114796,SUSHI PLUS,2101  56-57 Avenue Dollard ,LaSalle,Restaurant,Ouvert,20170208
+115824,TIM HORTONS (BATIMENT A),1   Carrefour Alexander-Graham-Bell ,Verdun,Restaurant,Ouvert,20170629
+114544,A & W ANGRIGNON,7077  3070 Boulevard Newman ,LaSalle,Restaurant service rapide,Ouvert,20161118
+114765,G. LA FRITE,396   Rue Saint-Antoine ,Lachine,Restaurant,Ouvert,20170418
+115094,MENU SUR LE POUCE,5155   Rue Wellington ,Verdun,Restaurant,Ouvert,20170320
+114766,PIZZA HUT (DOUBLE PIZZA),2972   Rue Remembrance ,Lachine,Restaurant,Ouvert,20170109
+116508,RESTAURANT GREENZ,395   Rue Saint-Jacques ,Lachine,Restaurant,Ouvert,20171002
+131197,BOUSTAN,2825   Rue Victoria ,Lachine,Restaurant service rapide,Ouvert,20250106
+128963,PIZZA HUT (MONTREAL-NORD),6154   Boulevard Henri-Bourassa Est,Montréal-Nord,Restaurant service rapide,Ouvert,20240205
+115383,PIZZA HUT 343,3969   Rue Wellington ,Verdun,Restaurant,Ouvert,20170503
+117499,RESTAURANT COMON,3969   Boulevard LaSalle ,Verdun,Restaurant,Ouvert,20180514
+116351,CAFE BENEDICTINS INC.,5511   Rue Verdun ,Verdun,Restaurant,Ouvert,20170906
+117663,LE PETIT ITALIEN,1265   Avenue Bernard ,Outremont,Restaurant,Ouvert,20180612
+117909,LE TREFLE TAVERNE URBAINE,4718   Rue Wellington ,Verdun,Restaurant,Ouvert,20180730
+117959,COMPLEXE GOUIN LANGELIER 3701,6700   Boulevard Gouin Est,Montréal-Nord,Restaurant,Ouvert,20180806
+117273,H 8 S CAFE,2130   Boulevard Saint-Joseph ,Lachine,Restaurant,Ouvert,20180314
+124808,CHEVALIERS DE COLOMB LACHINE #1776,380   Avenue 6e ,Lachine,Casse-croûte,Ouvert,20221027
+116161,ROSE CAFE RESTAURANT PATISSERIE,8644   Avenue Chaumont ,Anjou,Restaurant,Ouvert,20170927
+116980,ISAUTE ANJOU,8700   Boulevard Golf ,Anjou,Restaurant service rapide,Ouvert,20180306
+114527,CAFE DEPOT GELATO,7077  5170 Boulevard Newman ,LaSalle,Restaurant,Ouvert,20161130
+117018,RESTAURANT BLOOMFIELD,1199   Avenue Van Horne ,Outremont,Restaurant,Ouvert,20180124
+117352,THAI EXPRESS (ANGRIGNON),7077  3110 Boulevard Newman ,LaSalle,Restaurant service rapide,Ouvert,20180406
+115675,RESTAURANT EPICE DE L'INDE (GRILLADES VERDUN),938   Rue Église ,Verdun,Restaurant,Ouvert,20201211
+117373,YAMI SUSHI,6720   Boulevard Joseph-Renaud ,Anjou,Restaurant,Ouvert,20180411
+117434,RESTAURANT RITA,3681   Rue Wellington ,Verdun,Restaurant,Ouvert,20180425
+120606,RESTAURANT IL PAZZESCO,7031   Rue Jarry Est,Anjou,Restaurant,Ouvert,20190919
+119845,L'OEUFRIER LACHINE,830   Rue Notre-Dame ,Lachine,Restaurant,Ouvert,20190717
+126011,SAINT JJH & CAFE,3323   Rue Evelyn ,Verdun,Restaurant service rapide,Ouvert,20221020
+133319,MONTEIRO EXPRESS,2150   Avenue Dollard ,LaSalle,Restaurant,Ouvert,20251001
+119483,PIZZERIA 5 SAVEURS,282 B  Rue Elgar ,Verdun,Restaurant,Ouvert,20190228
+120739,BISTRO ISAKAYA,8178   Boulevard Champlain ,LaSalle,Restaurant,Ouvert,20210106
+120761,LA BELLE PROVINCE,6144   Boulevard Henri-Bourassa Est,Montréal-Nord,Restaurant,Ouvert,20191209
+120726,SUSHI BAE,4910 A  Rue Wellington ,Verdun,Restaurant,Ouvert,20191111
+120828,DOMINO'S PIZZA,6057   Boulevard Henri-Bourassa Est,Montréal-Nord,Restaurant,Ouvert,20191106
+120745,RESTAURANT DU PARC HENRI-BOURASSA (SHANISE),5280   Boulevard Henri-Bourassa Est,Montréal-Nord,Casse-croûte,Ouvert,20191015
+121067,RESTAURANT CHEZ MAYICHA,4830   Rue Verdun ,Verdun,Restaurant,Ouvert,20191217
+123137,FRENCH TAKOS (HENRI-BOURASSA),6047   Boulevard Henri-Bourassa Est,Montréal-Nord,Restaurant,Ouvert,20210503
+118417,RESTO-BAR RBG (BOMBAY GRILL),4631   Rue Wellington ,Verdun,Restaurant,Ouvert,20181105
+118558,RESTAURANT PIZZERIA CENTRALE,7610   Rue Centrale ,LaSalle,Restaurant,Ouvert,20190712
+119576,LA BETISE VERDUN,3807   Rue Wellington ,Verdun,Restaurant,Ouvert,20190620
+119097,RESTO CHEZ MA TANTE MARGUERITE,3180   Rue Fleury Est,Montréal-Nord,Restaurant,Ouvert,20190802
+119098,CICEK PATISSERIE,3656   Rue Fleury Est,Montréal-Nord,Restaurant,Ouvert,20190117
+119771,RESTAURANT BOUSTAN,8000   Boulevard Henri-Bourassa Est,Anjou,Restaurant,Ouvert,20190429
+118419,SUSHI VICTORIA INC.,2625   Rue Victoria ,Lachine,Restaurant,Ouvert,20181015
+118886,JANINE CAFE BRUNCH,3900   Rue Wellington ,Verdun,Restaurant,Ouvert,20190214
+118188,TRAITEUR BOSSA PRET A MANGER,4354   Rue Wellington ,Verdun,Restaurant,Ouvert,20180913
+119861,THAMMADA CUISINE THAI CONVIVIALE,1205   Avenue Bernard ,Outremont,Restaurant,Ouvert,20190927
+118354,CLUB DE GOLF METROPOLITAIN ANJOU,9555   Boulevard Golf ,Anjou,Restaurant,Ouvert,20181004
+118734,ENTREPRISE KERNELS ANJOU,7999  ZE007 Boulevard Galeries-d'Anjou ,Anjou,Casse-croûte,Ouvert,20181203
+120395,LA BELLE PROVINCE NOUVEAU,1663   Avenue Dollard ,LaSalle,Restaurant,Ouvert,20190803
+119466,AMIR,9201  300 Boulevard Métropolitain Est,Anjou,Restaurant service rapide,Ouvert,20190225
+122043,CAFE LILI & OLI,4554   Rue Wellington ,Verdun,Restaurant,Ouvert,20200812
+122044,LE VERDUN BEACH BAR A VIN,4816   Rue Wellington ,Verdun,Restaurant,Ouvert,20200812
+128543,RESTAURANT BUONA SERA,5337   Boulevard Henri-Bourassa Est,Montréal-Nord,Restaurant,Ouvert,20231107
+122420,RESTAURANT TANDOORI DELICIEUX,4616   Rue Wellington ,Verdun,Restaurant,Ouvert,20200924
+122437,SOUS LE PALMIER,2046   Rue Lapierre ,LaSalle,Restaurant,Ouvert,20200929
+121226,PIZZERIA REDIPIZZA,2074   Rue Thierry ,LaSalle,Restaurant,Ouvert,20200123
+122306,BOUSTAN LASALLE,7757   Boulevard Newman ,LaSalle,Restaurant,Ouvert,20200902
+121331,POULET ROUGE GALERIES D'ANJOU,7999  F006 Boulevard Galeries-d'Anjou ,Anjou,Restaurant,Ouvert,20200203
+121334,INDUSTRIA PIZZERIA & BAR - ANJOU,7999  G0014 Boulevard Galeries-d'Anjou ,Anjou,Restaurant,Ouvert,20200203
+121407,BOUF-VIT,7655   Boulevard Roi-René ,Anjou,Restaurant,Ouvert,20200206
+122607,LE NOUVEAU 3 COEURS,8640   Avenue Chaumont ,Anjou,Restaurant,Ouvert,20201102
+121658,RESTAURANT PIZZA FOREST 2014,4137   Rue Amiens ,Montréal-Nord,Restaurant,Ouvert,20230224
+119907,RESTAURANT AMIR,2972  60F Rue Remembrance ,Lachine,Restaurant,Ouvert,20190516
+121372,QUALITY HOTEL & SUITES MONTREAL EAST,8100   Avenue Neuville ,Anjou,Restaurant,Ouvert,20200205
+121965,RESTAURANT OLA LATINA,10701   Avenue Bellevois ,Montréal-Nord,Restaurant,Ouvert,20200610
+122041,BAR SOCIAL VERDUN,3819  101 Rue Wellington ,Verdun,Restaurant,Ouvert,20200630
+122171,ALICE ET THEO,3870   Rue Wellington ,Verdun,Restaurant service rapide,Ouvert,20200826
+118260,CAFE JARDIN (CAFE LE 5IEME),4437   Rue Wellington ,Verdun,Restaurant,Ouvert,20180925
+121178,POULET FRIT KENTUCKY (KFC) #1264,1551   Boulevard Shevchenko ,LaSalle,Restaurant,Ouvert,20200317
+121341,CAFE CHEZ CHARLOTTE,4601   Rue Verdun ,Verdun,Restaurant,Ouvert,20200218
+118494,ALLO MON COCO ANJOU,7999   Boulevard Galeries-d'Anjou ,Anjou,Restaurant,Ouvert,20181024
+120844,A&W LASALLE,7610   Boulevard Newman ,LaSalle,Restaurant service rapide,Ouvert,20200526
+118633,HARVEY'S #2675,11245   Boulevard Lacordaire ,Montréal-Nord,Restaurant service rapide,Ouvert,20190508
+119140,LES ENFANTS TERRIBLES (LOCAL DE PRÉPARATION POUR VILLE-MARIE),209   Rue Rotonde ,Verdun,Restaurant,Ouvert,20230803
+118732,CENTRE SANTE DORMEUS,5872  18 Boulevard Léger ,Montréal-Nord,Casse-croûte,Ouvert,20181205
+119186,RESTAURANT MONSELET O2 FILLES,3293   Rue Monselet ,Montréal-Nord,Restaurant,Ouvert,20190114
+119358,LES ENFANTS TERRIBLES (LOCAL DE PRÉPARATION POUR LAVAL),209   Rue Rotonde ,Verdun,Restaurant,Ouvert,20190219
+119496,B-BURGER (9359-9025 QUEBEC INC.),3451   Rue Fleury Est,Montréal-Nord,Restaurant,Ouvert,20190626
+121161,RESTAURANT BEBA,3900   Rue Ethel ,Verdun,Restaurant,Ouvert,20200709
+118233,O'SUSHI RESTAURANT,7577   Boulevard Newman ,LaSalle,Restaurant,Ouvert,20180919
+118497,RESTAURANT CHEZ LIEN,8171   Boulevard Newman ,LaSalle,Restaurant,Ouvert,20181024
+121510,GOUTER TROPICAL MARCHE,12265   Boulevard Rolland ,Montréal-Nord,Restaurant,Ouvert,20200227
+121685,SUZU,7500  B-15 Boulevard Galeries-d'Anjou ,Anjou,Restaurant,Ouvert,20240904
+121183,POULET FRIT KENTUCKY (KFC) #1276,7077   Boulevard Newman ,LaSalle,Restaurant,Ouvert,20200930
+120417,COCO FRUTTI  LASALLE,7741   Boulevard Newman ,LaSalle,Restaurant,Ouvert,20190807
+123460,FALAFEL YONI,4549   Rue Wellington ,Verdun,Restaurant,Ouvert,20210622
+133647,SUSHI WAEN (9540-7268 QUEBEC INC.),670   Rue Provost ,Lachine,Restaurant,Ouvert,20251124
+123909,PIZZA LION,1655   Avenue Dollard ,LaSalle,Restaurant,Ouvert,20210923
+124576,PETINOS LASALLE,7203   Boulevard Newman ,LaSalle,Restaurant,Ouvert,20220223
+124345,REAL FRUIT THE AUX PERLES,7999  5 Boulevard Galeries-d'Anjou ,Anjou,Restaurant service rapide,Ouvert,20211229
+124346,RESTAURANT ALEKEN,7999  F-007 Boulevard Galeries-d'Anjou ,Anjou,Restaurant service rapide,Ouvert,20220321
+123627,POULET FRIT KENTUCKY (PFK),6035   Boulevard Henri-Bourassa Est,Montréal-Nord,Restaurant,Ouvert,20210706
+123638,LES CAFES SECOND CUP GALERIE D'ANJOU,7999  K018A Boulevard Galeries-d'Anjou ,Anjou,Casse-croûte,Ouvert,20210622
+124430,THAI EXPRESS,10734   Boulevard Pie-IX ,Montréal-Nord,Restaurant,Ouvert,20220203
+124642,BOUCHERIE PROVISIONS (BERTHA'S),1142   Avenue Van Horne ,Outremont,Restaurant,Ouvert,20220310
+122870,PATES FRAICHES DU CHEF PAOLO,1383   Avenue Dollard ,LaSalle,Restaurant,Ouvert,20210611
+123017,ROTISSERIE ST-HUBERT,7979   Boulevard Newman ,LaSalle,Restaurant,Ouvert,20210621
+123753,VILLA WELLINGTON,4701   Rue Wellington ,Verdun,Restaurant,Ouvert,20210722
+121725,SUSHI SHOP OUTREMONT,1053   Avenue Bernard ,Outremont,Restaurant,Ouvert,20200710
+121972,RESTAURANT KUI,3865   Rue Wellington ,Verdun,Restaurant,Ouvert,20200709
+121557,RESTAURANT ET DELICATESSEN PHAISTOS,6000  C0013 Boulevard Henri-Bourassa Est,Montréal-Nord,Restaurant,Ouvert,20200914
+121660,BOSTON PIZZA,6857   Boulevard Newman ,LaSalle,Restaurant,Ouvert,20200529
+121812,SUBWAY,5872  19 Boulevard Léger ,Montréal-Nord,Restaurant service rapide,Ouvert,20200619
+122934,RESTAURANT URUMQI OZGU UYGHUR,1617   Avenue Dollard ,LaSalle,Restaurant,Ouvert,20210112
+123935,TINC SET ET ALMA,1233   Avenue Lajoie ,Outremont,Restaurant,Ouvert,20220311
+121772,MOA MOA,4424   Rue Wellington ,Verdun,Restaurant,Ouvert,20200630
+122362,NAMASTE INDIA,4230 A  Rue Wellington ,Verdun,Restaurant,Ouvert,20201006
+123877,L'OEUFRIER VERDUN,10   Rue Église ,Verdun,Restaurant,Ouvert,20210916
+123258,VIANA GRILLADES PORTUGAISES,2042   Rue Lapierre ,LaSalle,Restaurant,Ouvert,20210614
+123940,CAFE LA PLANCK,1375  B01103 Avenue Thérèse-Lavoie-Roux ,Outremont,Restaurant,Ouvert,20210929
+123499,PIZZA MADONA,8657   Avenue Chaumont ,Anjou,Restaurant,Ouvert,20210527
+123826,SUSHI NEWMAN INC.,7763   Boulevard Newman ,LaSalle,Restaurant,Ouvert,20210826
+124828,CAFE CHATO,4833   Rue Verdun ,Verdun,Restaurant,Ouvert,20220502
+125028,MILLMANS,3779   Rue Wellington ,Verdun,Restaurant,Ouvert,20220602
+125029,SUSHI SHOP VERDUN (9457-0249 QC INC.),4147   Boulevard LaSalle ,Verdun,Restaurant,Ouvert,20220527
+125035,NUTRITION MODE DE VIE,5235   Rue Wellington ,Verdun,Restaurant,Ouvert,20221011
+125086,RESTAURANT CHEF TANG,4123   Rue Verdun ,Verdun,Restaurant,Ouvert,20220602
+125094,A LA TABLE D'OUTREMONT,1187   Avenue Van Horne ,Outremont,Restaurant,Ouvert,20220603
+125489,RESTAURANTS A&W,7999   Boulevard Galeries-d'Anjou ,Anjou,Restaurant service rapide,Ouvert,20220726
+125315,YAMOYAMO CUISINE JAPONAISE,6000  C0021 Boulevard Henri-Bourassa Est,Montréal-Nord,Restaurant,Ouvert,20220622
+124908,CAFE SPINELLI (PLANTE CUISINE),200   Boulevard Montréal-Toronto ,Lachine,Restaurant,Ouvert,20220513
+124966,CAFE LLIOS,9641   Boulevard LaSalle ,LaSalle,Restaurant,Ouvert,20251222
+122279,LA BELLE ET LA BOEUF LASALLE,7077  1100 Boulevard Newman ,LaSalle,Restaurant,Ouvert,20210223
+121542,TRIPLE PIZZA,4594   Rue Verdun ,Verdun,Restaurant,Ouvert,20200312
+124298,SOUVLAKI AUTHENTIQUE LACHINE,1050   Rue Notre-Dame ,Lachine,Restaurant,Ouvert,20211203
+124159,KANASUK CUISINE CREOLE,5842   Boulevard Léger ,Montréal-Nord,Restaurant,Ouvert,20220314
+122253,DOMINO'S PIZZA,38  17 Place Commerce ,Verdun,Restaurant service rapide,Ouvert,20200820
+122816,RESTAURANT LA MAISON DE SEOUL,470   Avenue Lafleur ,LaSalle,Restaurant,Ouvert,20210315
+123349,CAFE KOMMA ROSTA,5300   Rue Wellington ,Verdun,Restaurant,Ouvert,20210513
+123697,BOUSTAN LACHINE,356   Rue Saint-Jacques ,Lachine,Restaurant,Ouvert,20210708
+123890,PIZZERIA GEPPETTO VERDUN,5583   Rue Verdun ,Verdun,Restaurant,Ouvert,20210921
+124807,MANGO TROPICAL,3466   Rue Fleury Est,Montréal-Nord,Restaurant,Ouvert,20220719
+124830,PIZZA EKOO,11861   Boulevard Langelier ,Montréal-Nord,Restaurant,Ouvert,20220606
+124836,MR. PUFFS,7999  H002 Boulevard Galeries-d'Anjou ,Anjou,Restaurant service rapide,Ouvert,20220504
+123145,UNIBURGER,4621   Rue Wellington ,Verdun,Restaurant,Ouvert,20210326
+125015,L2 BUBBLE TEA (WELLINGTON),4222   Rue Wellington ,Verdun,Restaurant,Ouvert,20220708
+123399,RESTAURANT MIKES,1850   Avenue Dollard ,LaSalle,Restaurant,Ouvert,20210429
+124743,ACROPOLIS PIZZARIA ET RESTAURANT,7291   Avenue Malicorne ,Anjou,Restaurant,Ouvert,20220408
+126881,LA BOUCHEE DE LEGUMES,476   Avenue Lafleur ,LaSalle,Restaurant,Ouvert,20230418
+125101,MISTER PATE,3914   Rue Monselet ,Montréal-Nord,Restaurant,Ouvert,20221011
+125117,RESTAURANT MCDONALDS,6797   Boulevard Newman ,LaSalle,Restaurant service rapide,Ouvert,20220608
+125232,RESTAURANT ARGANA,212   Avenue Boyer ,Lachine,Restaurant,Ouvert,20220616
+125239,MITO SUSHI,30  30 Place Commerce ,Verdun,Restaurant service rapide,Ouvert,20220616
+129168,SAHA DEJEUNER ET DINER (SWEET LEE'S),4150   Rue Wellington ,Verdun,Restaurant,Ouvert,20240327
+127735,ESCONDITE,3715   Rue Wellington ,Verdun,Restaurant,Ouvert,20230801
+127764,RESTAURANT SUBWAY,442   Avenue Lafleur ,LaSalle,Restaurant service rapide,Ouvert,20230802
+126977,ALIMENTATION POLISENOS ENR. ROULOTTE (RA6072M),3700   Rue Fleury Est,Montréal-Nord,Restaurant service rapide,Ouvert,20230915
+127487,MCDONALD (27660061 CANADA INC.),8300   Boulevard Newman ,LaSalle,Restaurant,Ouvert,20230704
+127116,AGEEPUM,90  D428 Avenue Vincent-D'Indy ,Outremont,Casse-croûte,Ouvert,20230419
+127563,GOUTER TROPICAL,4848   Boulevard Henri-Bourassa Est,Montréal-Nord,Restaurant,Ouvert,20230906
+127547,RESTAURANT LES 3 IMMIGRANTS,4135   Rue Amiens ,Montréal-Nord,Restaurant,Ouvert,20240801
+127603,SECOND CUP 9448,7  101 Place Commerce ,Verdun,Restaurant service rapide,Ouvert,20230713
+125853,LE BILBOQUET OUTREMONT,1311   Avenue Bernard ,Outremont,Restaurant,Ouvert,20220914
+131083,PIZZA LE REGAL,4334   Boulevard Henri-Bourassa Est,Montréal-Nord,Restaurant,Ouvert,20250407
+126256,NOTRE-BOEUF-DE-GRACE,3762   Rue Wellington ,Verdun,Restaurant,Ouvert,20221208
+126238,GRILLADES TORINO,7999  F008 Boulevard Galeries-d'Anjou ,Anjou,Restaurant service rapide,Ouvert,20221129
+125886,CAFE DANTE,1317   Avenue Van Horne ,Outremont,Restaurant,Ouvert,20221025
+126568,PRESOTEA LASALLE,7559   Boulevard Newman ,LaSalle,Restaurant,Ouvert,20230123
+126374,GRIL CALIENT-EH,7077  03120 Boulevard Newman ,LaSalle,Restaurant,Ouvert,20221216
+126422,ZOUKIS,7999  F003 Boulevard Galeries-d'Anjou ,Anjou,Restaurant service rapide,Ouvert,20221229
+126385,THAI EXPRESS,8071   Boulevard Newman ,LaSalle,Restaurant,Ouvert,20221219
+126604,PIZZA PIZZA,8000   Boulevard Henri-Bourassa Est,Anjou,Restaurant,Ouvert,20230207
+126282,LE PETIT WELLINGTON,3997   Rue Wellington ,Verdun,Restaurant,Ouvert,20221205
+126131,RESTAURANT LA GAVIOTA,1239   Avenue Lajoie ,Outremont,Restaurant,Ouvert,20230517
+126132,CAFE SOUVENIR,1261   Avenue Bernard ,Outremont,Restaurant,Ouvert,20221216
+127073,P23 DUMPLINGS (OUTREMONT),1346   Avenue Van Horne ,Outremont,Restaurant,Ouvert,20230413
+126588,MON AMI BARBECUE COREEN (VERDUN),3629   Rue Wellington ,Verdun,Restaurant,Ouvert,20230131
+129186,HARVEY'S,8000   Boulevard Henri-Bourassa Est,Anjou,Restaurant service rapide,Ouvert,20240408
+128496,SANDWICHERIE DAGWOODS,1005   Rue Notre-Dame ,Lachine,Restaurant,Ouvert,20231221
+128344,MAKAYA CHOCOLAT & BISTRO,2492   Boulevard Saint-Joseph ,Lachine,Restaurant,Ouvert,20240417
+128164,BARISTELLO OUTREMONT,1330   Avenue Thérèse-Lavoie-Roux ,Outremont,Restaurant,Ouvert,20230911
+128516,RESTAURANT VAN HORNE,1507   Avenue Van Horne ,Outremont,Restaurant,Ouvert,20240305
+127408,TIM HORTONS,30   Rue Église ,Verdun,Restaurant service rapide,Ouvert,20230615
+128015,SAVEUR UNIQUE,10213   Boulevard Pie-IX ,Montréal-Nord,Restaurant,Ouvert,20240213
+128016,TIM HORTONS,10005   Boulevard Louis-H.-La Fontaine ,Anjou,Restaurant service rapide,Ouvert,20240115
+128018,CASSE-CROUTE ARNENA CHAUMONT,8750   Avenue Chaumont ,Anjou,Restaurant,Ouvert,20231005
+128536,TOUJOURS MIKES,8100  200 Boulevard Golf ,Anjou,Restaurant,Ouvert,20240221
+128463,PIZZA PIZZA,1305   Rue Notre-Dame ,Lachine,Restaurant,Ouvert,20240108
+128197,FORNO PIZZA FRANKIE'S,695   Avenue 11e ,Lachine,Restaurant,Ouvert,20240425
+128198,CAFE WELINA,38  8 Place Commerce ,Verdun,Restaurant,Ouvert,20230913
+125661,IKU RAMEN,4913   Rue Wellington ,Verdun,Restaurant,Ouvert,20230215
+125453,SUSHI SHOP,8061   Boulevard Newman ,LaSalle,Restaurant,Ouvert,20221122
+125466,COMPTOIR ST-JO,1000   Boulevard Saint-Joseph ,Lachine,Restaurant,Ouvert,20221013
+128226,RESTAURANT RAMEN ISSHIN,3876   Rue Wellington ,Verdun,Restaurant,Ouvert,20240111
+125330,RESTAURANT FIMO,7075   Rue Jarry Est,Anjou,Restaurant,Ouvert,20220629
+126981,RESTAURANT ARCHWAY (VERDUN),3683   Rue Wellington ,Verdun,Restaurant,Ouvert,20230321
+126023,RESTAURANT TOTO,1380   Rue Notre-Dame ,Lachine,Restaurant,Ouvert,20221025
+126153,VRAI FRUIT BUBBLE THÉ,2657   Avenue Van Horne ,Outremont,Restaurant,Ouvert,20221128
+126226,CAFE NAVIRE,1273   Avenue Van Horne ,Outremont,Restaurant,Ouvert,20221201
+126269,JUGO JUICE,7077   Boulevard Newman ,LaSalle,Restaurant,Ouvert,20221205
+127602,O'NOUILLES,4847   Rue Verdun ,Verdun,Restaurant,Ouvert,20230810
+125439,KETIW COMPTOIR CAMBODGIEN,3866   Rue Wellington ,Verdun,Restaurant,Ouvert,20220718
+128099,WELLDUN PIZZA,4434   Rue Wellington ,Verdun,Restaurant,Ouvert,20230831
+126689,VRAI FRUIT BUBBLE THE,7077  00930 Boulevard Newman ,LaSalle,Restaurant,Ouvert,20230209
+128389,LE GOUT THAI,10660   Boulevard Pie-IX ,Montréal-Nord,Restaurant,Ouvert,20240409
+128390,TAQUERIA MEX,7093   Rue Jarry Est,Anjou,Restaurant,Ouvert,20240419
+126778,LE CAFE DE LACHINE,650   Avenue 16e ,Lachine,Casse-croûte,Ouvert,20230303
+126783,RESTAURANT KFC,4086   Rue Wellington ,Verdun,Restaurant,Ouvert,20230525
+128088,RESTAURANT LA BELLE CREOLE,4077   Rue Castille ,Montréal-Nord,Restaurant,Ouvert,20240227
+128089,KOVEST RESTO,5158   Boulevard Henri-Bourassa Est,Montréal-Nord,Restaurant,Ouvert,20240311
+127394,TIM HORTONS,22   Place Commerce ,Verdun,Restaurant,Ouvert,20230614
+128407,PATIALA SHAHI,1713   Avenue Dollard ,LaSalle,Restaurant,Ouvert,20231016
+130317,RESTAURANT PIZZERIA CHATEAU BEAURIVAGE,6894  C Boulevard Gouin Est,Montréal-Nord,Restaurant,Ouvert,20240912
+130334,SUSHI TIME (WELLINGTON),4534   Rue Wellington ,Verdun,Restaurant,Ouvert,20240916
+129863,CHATIME ANGRIGNON,7077  A-K6 Boulevard Newman ,LaSalle,Restaurant,Ouvert,20240717
+129553,FALAFEL SAINT-JACQUES,1299   Rue Notre-Dame ,Lachine,Restaurant,Ouvert,20240607
+130420,TRAITEUR LA SAPIDE,3461   Boulevard Gouin Est,Montréal-Nord,Restaurant,Ouvert,20240920
+129362,VAVA RESTO,4274   Boulevard Henri-Bourassa Est,Montréal-Nord,Restaurant,Ouvert,20240522
+128878,LES SABLES D'OR,6381   Boulevard Roi-René ,Anjou,Restaurant,Ouvert,20240123
+129095,BATON ROUGE,7077   Boulevard Newman ,LaSalle,Restaurant,Ouvert,20240723
+129098,CORA DEJEUNERS,7573   Boulevard Newman ,LaSalle,Restaurant,Ouvert,20240415
+128953,TIM HORTONS,7150   Rue Jarry Est,Anjou,Restaurant service rapide,Ouvert,20240228
+128783,MANCHU WOK,7077   Boulevard Newman ,LaSalle,Restaurant,Ouvert,20240110
+128988,LA BASE CAFE BUVETTE,5898   Rue Verdun ,Verdun,Restaurant,Ouvert,20240212
+128826,CAFE LALA MONTREAL,3100   Rue Saint-Antoine ,Lachine,Restaurant,Ouvert,20240709
+128993,MCDONALDS,8100   Boulevard Champlain ,LaSalle,Restaurant service rapide,Ouvert,20240213
+129100,CENTRALE BERGHAM / MONT TACOS,7773   Boulevard Newman ,LaSalle,Restaurant,Ouvert,20240501
+129101,DEPANNEUR MARCHE MILDRED,2034   Rue Lapierre ,LaSalle,Restaurant,Ouvert,20240415
+129158,REX PIZZA,4811   Rue Wellington ,Verdun,Restaurant,Ouvert,20240320
+129159,ALIMENTATIONS PIE-IX (BOUSTAN & B12 BURGER),10490   Boulevard Pie-IX ,Montréal-Nord,Restaurant,Ouvert,20240410
+129166,9491-9552 QUEBEC INC./ CAFE DEPOT,1001   Avenue Outremont ,Outremont,Restaurant service rapide,Ouvert,20240325
+128946,TIM HORTONS,6130   Boulevard Henri-Bourassa Est,Montréal-Nord,Restaurant service rapide,Ouvert,20240215
+128853,HUONG XUA RESTAURANT,7061   Rue Jarry Est,Anjou,Restaurant,Ouvert,20240807
+128856,MCDONALD'S,7101   Boulevard Galeries-d'Anjou ,Anjou,Restaurant service rapide,Ouvert,20240126
+128626,CHURRAS BBQ BRESILIEN TRAITEUR,4900   Rue Wellington ,Verdun,Restaurant,Ouvert,20231130
+129312,INDIAN TANDOORI PIZZA,2038   Rue Lapierre ,LaSalle,Restaurant,Ouvert,20240621
+129314,RESTAURANT PILI-PILI,1657   Avenue Dollard ,LaSalle,Restaurant,Ouvert,20240603
+129193,RESTAURANT CASSE-CROUTE VALDE INC.,3736   Rue Sabrevois ,Montréal-Nord,Casse-croûte,Ouvert,20240409
+129987,RESTAURANT AMIENS,4835   Rue Amiens ,Montréal-Nord,Restaurant,Ouvert,20240801
+129334,MAISON O THE LASALLE,2054   Rue Thierry ,LaSalle,Restaurant,Ouvert,20240517
+129315,BEN ET FLORENTINE,300   Chemin Golf ,Verdun,Restaurant,Ouvert,20240515
+130235,CHEZ LOULOUSE ET DANIEL,10839   Boulevard Pie-IX ,Montréal-Nord,Casse-croûte,Ouvert,20240829
+129595,PIZZA POULET NEW YORK,6352   Rue Pascal ,Montréal-Nord,Restaurant,Ouvert,20240722
+129606,PYZA FOODS,1256   Avenue Dollard ,LaSalle,Restaurant,Ouvert,20240612
+129614,CASSE-CROUTE NORMAND,4826   Rue Verdun ,Verdun,Restaurant service rapide,Ouvert,20240613
+129500,RESTAURANT SOUVLAKI,133   Rue Saint-Jacques ,Lachine,Restaurant,Ouvert,20240711
+129325,DOUBLE PIZZA,1200   Rue Provost ,Lachine,Restaurant,Ouvert,20240516
+130290,LA GASTRONOMIE HAITIENNE RESTO,3650   Rue Monselet ,Montréal-Nord,Restaurant,Ouvert,20250310
+130292,HERITAGE SALLE DE RECEPTION ET BUFFET,4981   Rue Charleroi ,Montréal-Nord,Restaurant,Ouvert,20250328
+130063,AU VIEUX DULUTH (LASALLE),7205   Boulevard Newman ,LaSalle,Restaurant,Ouvert,20240813
+130171,RESTAURANT POKE MONSTER,7999  F-009 Boulevard Galeries-d'Anjou ,Anjou,Restaurant service rapide,Ouvert,20250103
+131208,RESTAURANT T-UNIK,7705   Rue Centrale ,LaSalle,Restaurant,Ouvert,20250205
+131211,MIN. T,496   Avenue 90e ,LaSalle,Restaurant,Ouvert,20250107
+131226,ROTISSERIE GOOD LUCK BBQ,6508   Boulevard Léger ,Montréal-Nord,Restaurant,Ouvert,20250320
+128663,3 MADAMES DUMPLINGS,3872   Rue Wellington ,Verdun,Restaurant,Ouvert,20231220
+128664,CAFE L'APRES-SOLEIL,5887   Rue Bannantyne ,Verdun,Restaurant,Ouvert,20231213
+130692,MRCAJUN LASALLE,2036   Rue Lapierre ,LaSalle,Restaurant,Ouvert,20241015
+130486,THES BOBAJU,1290   Rue Notre-Dame ,Lachine,Restaurant,Ouvert,20241025
+130653,MI AMOUR CAFE & LOUNGE,7654   Rue Centrale ,LaSalle,Restaurant,Ouvert,20241015
+130736,JOYO,4567   Rue Wellington ,Verdun,Restaurant,Ouvert,20241020
+128546,LE GODOT,5145   Rue Wellington ,Verdun,Restaurant,Ouvert,20240112
+129036,CAFE NOCTIS,4844  4844 Rue Wellington ,Verdun,Restaurant,Ouvert,20240305
+129058,KAZO RAMEN,7569   Boulevard Newman ,LaSalle,Restaurant,Ouvert,20240226
+128947,RESTAURANT PIRI-PIRI,7551   Boulevard Newman ,LaSalle,Restaurant,Ouvert,20240131
+129138,CAFE EVIZA,7685   Rue Centrale ,LaSalle,Casse-croûte,Ouvert,20240501
+129139,MAGDA CAFE,7694   Rue Édouard ,LaSalle,Restaurant,Ouvert,20240517
+130749,POULET ROUGE (VERDUN),4400   Rue Wellington ,Verdun,Restaurant,Ouvert,20241021
+128924,SUBWAY,4235   Rue Wellington ,Verdun,Restaurant service rapide,Ouvert,20240126
+130861,PIZZA 2 POINTES,1070   Rue Provost ,Lachine,Restaurant,Ouvert,20241107
+130863,PETROS TAVERNE GRECQUE,600   Boulevard Saint-Joseph ,Lachine,Restaurant,Ouvert,20250723
+130679,TIM HORTONS,3611   Boulevard Henri-Bourassa Est,Montréal-Nord,Restaurant service rapide,Ouvert,20250127
+130685,MONSIEUR SHAWARMA,6425  D2B Boulevard Léger ,Montréal-Nord,Restaurant,Ouvert,20250313
+129525,KANE GRILLADE (KANE ÉPICERIE),1505   Avenue Dollard ,LaSalle,Restaurant service rapide,Ouvert,20240605
+129260,SALLE DE RÉCEPTION IL GABBIANO,2101  33 Avenue Dollard ,LaSalle,Restaurant,Ouvert,20240502
+130819,RESTAURANT LAKAYZOE EXPRESS,11810   Boulevard Langelier ,Montréal-Nord,Restaurant,Ouvert,20241029
+129642,EVEREST MASALA INDIAN CUISINE,7065   Rue Jarry Est,Anjou,Restaurant,Ouvert,20240913
+129340,PIZZA FEU,78   Rue Centrale ,LaSalle,Restaurant,Ouvert,20240710
+131025,LE TAKLAMAKAN,7401  35A Boulevard Newman ,LaSalle,Restaurant,Ouvert,20250703
+131044,FOCUS CAFE,6000   Boulevard Henri-Bourassa Est,Montréal-Nord,Restaurant,Ouvert,20241126
+131045,RESTAURANT SUBWAY,5875   Boulevard Henri-Bourassa Est,Montréal-Nord,Restaurant service rapide,Ouvert,20241206
+130155,RESTAURANT PETINOS,6180   Boulevard Henri-Bourassa Est,Montréal-Nord,Restaurant,Ouvert,20250109
+131125,MOLLY TEA,1525   Avenue Van Horne ,Outremont,Restaurant,Ouvert,20250204
+131379,LES DÉLICES DE L'ISLE MAURICE,272   Rue Hickson ,Verdun,Restaurant,Ouvert,20250206
+131381,PIZZA TIFOSI,9   Avenue Vincent-D'Indy ,Outremont,Restaurant,Ouvert,20250221
+131703,RESTAURANT GIWA,3780   Rue Wellington ,Verdun,Restaurant,Ouvert,20250312
+131704,POKE MONSTER,3910   Rue Wellington ,Verdun,Restaurant,Ouvert,20250312
+131705,PIZZERIA NO.900 (VERDUN),4578   Rue Wellington ,Verdun,Restaurant,Ouvert,20250312
+131537,GRILLADES TORINO (CARREFOUR ANGRIGNON),7077   Boulevard Newman ,LaSalle,Restaurant,Ouvert,20250228
+131634,RESTAURANT AMIR,7077   Boulevard Newman ,LaSalle,Restaurant,Ouvert,20250310
+131587,PIZZA TIFOSI MONTREAL-NORD,6353   Rue Dijon ,Montréal-Nord,Restaurant,Ouvert,20260506
+131592,MANGO BICHE MIA,7999   Boulevard Galeries-d'Anjou ,Anjou,Casse-croûte,Ouvert,20250306
+131716,TIM HORTON,7077   Boulevard Newman ,LaSalle,Restaurant,Ouvert,20250320
+131722,CHEZ L'GOURMAND,3135   Rue Notre-Dame ,Lachine,Restaurant,Ouvert,20250611
+131538,RESTAURANT TULAROSA,1701   Rue Lapierre ,LaSalle,Restaurant,Ouvert,20250918
+131578,RESTAURANT MC DONALD'S,430   Avenue 28e ,Lachine,Restaurant,Ouvert,20250414
+131737,DARLIE BAR RESTO,6600   Boulevard Léger ,Montréal-Nord,Restaurant,Ouvert,20250829
+132842,ARENA SAVOUREUX,180   Rue Provost ,Lachine,Restaurant,Ouvert,20251203
+133573,PIRI PIRI,7999  H002 Boulevard Galeries-d'Anjou ,Anjou,Restaurant,Ouvert,20251113
+131798,UMI SUSHI,38  09 Place Commerce ,Verdun,Restaurant,Ouvert,20250319
+134721,SOUS-MARIN BA CAT,10607   Boulevard Pie-IX ,Montréal-Nord,Restaurant,Ouvert,20260526
+132891,CREMERIE ROYALE INC.,7351   Rue Jarry Est,Anjou,Restaurant,Ouvert,20250723
+132070,CHICKEN PLUS LACHINE,1153   Rue Notre-Dame ,Lachine,Restaurant,Ouvert,20251104
+129339,RESTAURANT MELANO,79   Avenue Lafleur ,LaSalle,Restaurant,Ouvert,20240527
+132698,CHAMPION PIZZA,5412   Rue Charleroi ,Montréal-Nord,Restaurant,Ouvert,20251006
+134764,CAFE LE PHYLACTERE PAR MAYA'S PATISSERIE,1080   Avenue Dollard ,LaSalle,Casse-croûte,Ouvert,20260601
+134536,RESTAURANT WENDY'S,8699   Boulevard Newman ,LaSalle,Restaurant,Ouvert,20260608
+133830,JUNGLE LIVRAISON CAFE INC.,1061   Rue Église ,Verdun,Restaurant,Ouvert,20260106
+133961,MONT BRISE,103   Rue Jacques-Le Ber ,Verdun,Restaurant,Ouvert,20260213
+131210,RESTAURANT O'KIF,9510   Rue Clément ,LaSalle,Restaurant,Ouvert,20250423
+133674,CENTRE SPORTIF SOCCEROOF LASALLE INC,7816   Boulevard Champlain ,LaSalle,Restaurant,Ouvert,20260223
+131809,FRESH KITCHEN MTL,7056   Rue Allard ,LaSalle,Restaurant,Ouvert,20250320
+132444,PIZZERIA LACHINE (9538-0945 QUEBEC INC.),598   Rue Victoria ,Lachine,Restaurant,Ouvert,20250708
+132066,RAM SWEET SHOP,1475   Boulevard Shevchenko ,LaSalle,Restaurant,Ouvert,20250505
+132268,MYERS,1049   Avenue Van Horne ,Outremont,Restaurant,Ouvert,20251212
+134108,9543-3132 QUEBEC INC.,38   Place Commerce ,Verdun,Restaurant,Ouvert,20260225
+133336,CAFE BIO LE VIVARIUM,1375  B-0110.2 Avenue Thérèse-Lavoie-Roux ,Outremont,Casse-croûte,Ouvert,20251010
+133535,POUTINE EXPRESS,5054   Rue Castille ,Montréal-Nord,Restaurant,Ouvert,20260401
+131867,EDESSA KEBAB,1659   Avenue Dollard ,LaSalle,Restaurant,Ouvert,20250929
+131868,WETZEL'S PRETZELS,7077   Boulevard Newman ,LaSalle,Restaurant,Ouvert,20250331
+131870,VILLA OPALE,650   Avenue 32e ,Lachine,Restaurant,Ouvert,20250704
+132177,KHYATI CUISINE,685   Rue Notre-Dame ,Lachine,Restaurant,Ouvert,20251202
+133624,LA TABLEE D'ANDRE,1718   Boulevard Saint-Joseph ,Lachine,Restaurant,Ouvert,20251119
+133626,CAFE KAVA PLUS INC,1589   Avenue Van Horne ,Outremont,Restaurant,Ouvert,20260210
+132133,CAFE INTERNATIONAL,5600  22 Boulevard Henri-Bourassa Est,Montréal-Nord,Casse-croûte,Ouvert,20250527
+134343,RESTAURANT LA MER JAUNE,5832   Boulevard Léger ,Montréal-Nord,Restaurant,Ouvert,20260819
+133430,LA PIDZ,350   Rue Strathmore ,Verdun,Restaurant,Ouvert,20251029
+133434,ROCH LE COQ,1541   Avenue Van Horne ,Outremont,Restaurant,Ouvert,20251029
+133438,HARMONIE ORIENTALE (9546-4293 QUEBEC INC.),1615   Avenue Dollard ,LaSalle,Restaurant,Ouvert,20260324
+133439,PIZZA CLASSIQUE MTL,7695   Rue Centrale ,LaSalle,Restaurant,Ouvert,20260223
+133347,LE CONTINENT CHEZ MAMITON,5605   Rue Amos ,Montréal-Nord,Restaurant,Ouvert,20260401
+133172,9541-3175 QUEBEC INC. (BOLS BOLS),4145   Boulevard LaSalle ,Verdun,Restaurant,Ouvert,20250820
+132826,QUICK STOP,3376   Rue Monselet ,Montréal-Nord,Restaurant,Ouvert,20260220
+132539,TIM HORTON,9201  100 Boulevard Métropolitain Est,Anjou,Restaurant,Ouvert,20251105
+134018,GRILLADES AMIRA LASALLE,1460   Avenue Dollard ,LaSalle,Restaurant,Ouvert,20260330
+134019,ROYAL RASOI,1611   Avenue Dollard ,LaSalle,Restaurant,Ouvert,20260319
+134021,CANTEEN PUNJAB,7681   Boulevard Newman ,LaSalle,Restaurant,Ouvert,20260402
+130797,CUISINE ISTANBUL KEBAB & DONER,10223   Boulevard Pie-IX ,Montréal-Nord,Restaurant,Ouvert,20241023
+133169,LE BILLY,4019   Rue Wellington ,Verdun,Restaurant,Ouvert,20250820
+133170,CAFE KAHWA - DE LA WELL INC.,4900   Rue Wellington ,Verdun,Restaurant,Ouvert,20250820
+133171,PIZZA STANZ,5001   Rue Wellington ,Verdun,Restaurant,Ouvert,20250820
+134484,LE FIGARO,5200   Rue Hutchison ,Outremont,Restaurant,Ouvert,20260420
+134492,QUE-BAB INC.,8601   Avenue Chaumont ,Anjou,Restaurant,Ouvert,20260422
+132643,9537-1514 QUEBEC INC (I AM PHO),4319   Rue Wellington ,Verdun,Restaurant,Ouvert,20250708
+134532,RESTAURANT LASALLE DRIVE-IN,8760   Boulevard LaSalle ,LaSalle,Restaurant service rapide,Ouvert,20260429
+134534,CUISINE ET TRAITEUR VICKY,1497   Avenue Dollard ,LaSalle,Restaurant,Ouvert,20260413
+134535,B12 BURGER,7563   Boulevard Newman ,LaSalle,Restaurant service rapide,Ouvert,20260501
+134541,TRAITEUR CASHER GEORGE XVIII INC.,1  220 Rue Provost ,Lachine,Restaurant,Ouvert,20260528
+133305,MAZ HALL SALLE DE RECEPTION,1340   Rue Notre-Dame ,Lachine,Restaurant,Ouvert,20250926
+132878,BARBECUE TANDOORI,2050   Rue Lapierre ,LaSalle,Restaurant,Ouvert,20250722
+134450,TIM HORTONS,10592   Chemin Côte-de-Liesse ,Lachine,Restaurant service rapide,Ouvert,20260520
+133547,DELICES KAWAII INC,7077   Boulevard Newman ,LaSalle,Restaurant,Ouvert,20251110
+132657,M. MI INC.,1495   Rue Notre-Dame ,Lachine,Restaurant,Ouvert,20260114
+132661,LE TRAITEUR.CA,235   Avenue 6e ,Lachine,Restaurant,Ouvert,20251204
+134177,AILES ET POUTINE MONTREAL,6425   Boulevard Léger ,Montréal-Nord,Restaurant,Ouvert,20260305
+134179,PIZZA SALVATORE,8226   Boulevard Henri-Bourassa Est,Anjou,Restaurant,Ouvert,20260330
+131706,JACK LE COQ VERDUN,4501   Rue Wellington ,Verdun,Restaurant,Ouvert,20250312
+134918,LES MOMOS,4436   Rue Wellington ,Verdun,Restaurant,Ouvert,20260709
+131003,SEAU DE CRABE,5833   Boulevard Léger ,Montréal-Nord,Restaurant,Ouvert,20250527
+132791,MAISON DE KABAB VERDUN,7  102 Place Commerce ,Verdun,Restaurant,Ouvert,20250716
+132541,SUSHI TIME VERDUN / SOUS MARINS VIET EXPRESS,4536   Rue Wellington ,Verdun,Restaurant,Ouvert,20250702
+133644,POULET ROUGE,10640   Boulevard Pie-IX ,Montréal-Nord,Restaurant,Ouvert,20251121
+133645,LA DIPERIE,38   Place Commerce ,Verdun,Restaurant,Ouvert,20251121
+134202,BEAU REVEIL RESTAURANT INC.,4703   Rue Charleroi ,Montréal-Nord,Restaurant,Ouvert,20260715
+131816,CASA GRECQUE,10651   Boulevard Pie-IX ,Montréal-Nord,Restaurant,Ouvert,20250819
+131819,RESTAURANT COUPE MYSTIQUE,10815   Boulevard Pie-IX ,Montréal-Nord,Restaurant,Ouvert,20250714
+135083,CARTIER BENEDICTE MAUDE (CAFE 5TH FLOOR),1499   Avenue Dollard ,LaSalle,Restaurant,Ouvert,20260729
+133721,VIDA SUSHI,3705   Rue Fleury Est,Montréal-Nord,Restaurant,Ouvert,20260327
+135356,CAFE LOCAL LOCAL COMPTOIR MUSIQUE,200  B-241 Avenue Vincent-D'Indy ,Outremont,Restaurant,Ouvert,20260914
+131850,HAZARABEDIAN & TOSIKYAN INC,5101   Rue Bannantyne ,Verdun,Restaurant,Ouvert,20250327
+134358,CASA TATO,4344   Rue Amiens ,Montréal-Nord,Restaurant,Ouvert,20260819
+132067,VINCENT SOUS-MARINS & PIZZA,4031   Boulevard Henri-Bourassa Est,Montréal-Nord,Restaurant,Ouvert,20250505
+132485,CAFE JARDIN,5200   Rue Wellington ,Verdun,Restaurant,Ouvert,20250626
+131589,CASSE-CROÛTE ASSIETTE DES ANTILLES,4433   Rue Amiens ,Montréal-Nord,Casse-croûte,Ouvert,20250520
+134053,MIKU SUSHI BAR,4559   Rue Wellington ,Verdun,Restaurant,Ouvert,20260217
+133013,LES ROTISSERIES ST-HUBERT LTEE,10495   Boulevard Pie-IX ,Montréal-Nord,Restaurant,Ouvert,20251002
+133018,RESTAURANT RAMEN ISSHIN ANJOU,7999   Boulevard Galeries-d'Anjou ,Anjou,Restaurant,Ouvert,20251113
+134303,9557-9785 QUEBEC INC. (TORINO),7077  3020 Boulevard Newman ,LaSalle,Restaurant,Ouvert,20260323
+133802,LA GRILLADE,9150   Rue Airlie ,LaSalle,Restaurant,Ouvert,20251223
+132902,SAVEURS DE SHIRAZ INC.,4076   Rue Wellington ,Verdun,Restaurant,Ouvert,20250724
+132075,CAFE GELATO EN ROUTE,8000   Boulevard Henri-Bourassa Est,Anjou,Restaurant,Ouvert,20250929
+132076,MANCHU WOK,8000   Boulevard Henri-Bourassa Est,Anjou,Restaurant,Ouvert,20250625
+133010,MARGUERITE RESTAURANT INC.,5608   Boulevard Léger ,Montréal-Nord,Restaurant,Ouvert,20260402
+133011,MONTEIRO MTL NORD,4668   Rue Charleroi ,Montréal-Nord,Restaurant,Ouvert,20250918
+133312,DÉPANNEUR A TOUT PRIX,180   Rue Saint-Jacques ,Lachine,Restaurant,Ouvert,20250930
+133662,BEIGNETS MOELLEUX INC,4847   Rue Wellington ,Verdun,Restaurant,Ouvert,20251126
+134406,SUSHI 111,2213   Boulevard Mont-Royal ,Outremont,Restaurant,Ouvert,20260709
+134941,LE CLUB FITNESS,8351   Boulevard Newman ,LaSalle,Casse-croûte,Ouvert,20260715
+133859,LE CASSE-CROUTE DE TACOS REVOLUTION (ANTONIO ARMANDO ALVAREZ BALTAZAR),1070   Rue Notre-Dame ,Lachine,Restaurant,Ouvert,20260108
+133863,SUSHI SAMA (CENTRE COMMERCIAL GALERIE ANJOU),7999   Boulevard Galeries-d'Anjou ,Anjou,Restaurant,Ouvert,20260123
+133442,9545-7933 QUEBEC INC. (BUFFALO BILL WINGS),620   Avenue 90e ,LaSalle,Restaurant,Ouvert,20251203
+133443,STARBUCKS COFFEE (84585),665   Avenue 32e ,Lachine,Restaurant service rapide,Ouvert,20260401
+133444,OSMOW'S SHAWARMA,665 B  Avenue 32e ,Lachine,Restaurant service rapide,Ouvert,20260224
+133447,COLLEGE STANISLAS-LAJOIE,760   Boulevard Dollard ,Outremont,Restaurant,Ouvert,20251030
+133953,DINETTE DORÉE,6015   Boulevard LaSalle ,Verdun,Restaurant,Ouvert,20260203
+134088,MONTEIRO WELLINGTON,4349   Rue Wellington ,Verdun,Restaurant,Ouvert,20260223
+135198,MONTRÉAL YOLKY,4355   Rue Wellington ,Verdun,Restaurant,Ouvert,20260819
+125422,CAFE SAINT-HENRY,4327   Rue Wellington ,Verdun,Restaurant,Ouvert,20220715
+133565,RESTAURANT L'IN-TIME,299   Rue Église ,Verdun,Restaurant,Ouvert,20251112
+133568,DOUBLE PIZZA,620   Avenue 90e ,LaSalle,Restaurant service rapide,Ouvert,20251112
+134371,LES RESTAURANTS QUICK SERVE (WENDY'S),7295   Boulevard Galeries-d'Anjou ,Anjou,Restaurant,Ouvert,20260507
+134287,STATION DONER KEBAB,4401   Rue Wellington ,Verdun,Restaurant,Ouvert,20260320
