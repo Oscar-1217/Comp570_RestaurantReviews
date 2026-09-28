@@ -1,0 +1,73 @@
+borough,restaurant_name,address,google,doordash,ubereats
+Anjou, REAL FRUIT THE AUX PERLES, 7999  5 Boulevard Galeries-d'Anjou, true, true, false
+MontrΘal, CAFE ATOMIC, 3606   Rue Ontario Est, true, false, false
+MontrΘal, FLORIMONT CAF╔/VIN, 907   Boulevard Rosemont, true, false,false
+MontrΘal, GATEAU BRISE, 1860   Boulevard De Maisonneuve Ouest, true, false, true
+MontrΘal, LE TOXIQUE RESTAURANT INC., 2468   Rue Jean-Talon Est, true, true, false
+MontrΘal, AU COMPTOIR FRAIS #313, 22  313 Chemin Macdonald, true, false, false
+Verdun, LES ENFANTS TERRIBLES (LOCAL DE PR╔PARATION POUR VILLE-MARIE), 209   Rue Rotonde, true, false, false
+MontrΘal, RESTAURANT JOE BEEF (NOTRE-DAME), 2491   Rue Notre-Dame Ouest, true, false, false
+MontrΘal, CAFE DEPOT, 1155   Boulevard RenΘ-LΘvesque Ouest, true, false, true
+MontrΘal, LE CAFE BLOOM, 1940   Rue Centre, true, false, false
+MontrΘal, BAR LE MIC KARAOKE LOUNGE, 1695   Boulevard De Maisonneuve Ouest, true, false, false
+MontrΘal, MISS TACOS MONTREAL, 6720   Boulevard Saint-Laurent,true,false,true
+MontrΘal, MOREIRAS, 1748   Rue Notre-Dame Ouest, true, false, true
+MontrΘal-Nord, TURQUOISE RESTAURANT BOULANGERIE, 3662   Rue Fleury Est,true,false,false
+MontrΘal, RESTAURANT PHO MYMY EXPRESS, 408   Rue Gilford,true,true,false
+MontrΘal, INFINITHE, 7363   Rue Sherbrooke Ouest,true,false,false
+MontrΘal, CAFE KUJIRA, 4250   Rue Augustin-Frigon,true,false,false
+MontrΘal, LE CARRE, 1191   Place Phillips ,true,false,false
+MontrΘal, RESTO CHICHO, 6580   Boulevard Saint-Laurent ,true,false,true
+MontrΘal, CAFE L'ETINCELLE, 1991   Rue Beaubien Est,true,false,false
+MontrΘal, TUSOK-TUSOK, 6225   Avenue Victoria,true,false,true
+MontrΘal, ROTISSERIE LA LUNE, 391   Rue Saint-Zotique Est,true,false,false
+MontrΘal, BISTROT LA FABRIQUE ET LA FABRIQUE ANNEXE, 3619   Rue Saint-Denis,true,false,false
+MontrΘal, RESTAURANT L'ESCAPE, 5241   Boulevard DΘcarie,true,false,true
+MontrΘal, RESTAURANT NOZY, 156   Rue Saint-Zotique Est,true,false,true
+MontrΘal, PIZZERIA CROSTA, 56   Rue Saint-Viateur Ouest,true,false,true
+MontrΘal, TO DINETTE VIET, 6553   Rue Saint-Hubert,true,false,true
+MontrΘal, BISTRO 1242 BAR SPORTIF, 1242   Rue Drummond ,true,false,true
+MontrΘal, QUEUE DE CASTOR #255, 22   Chemin Macdonald ,true,false,false
+LaSalle, CAFE EVIZA, 7685   Rue Centrale ,true,false,true
+MontrΘal, RESTAURANT INDIA ROSA/ PASS╔ COMPOS╔, 1241   Avenue Mont-Royal Est,true,false,false
+MontrΘal, RESTAURANT CHEZ CHILI, 1050 B  Rue Clark,true,false,true
+MontrΘal, RESTAURANT CANDIDE, 551   Rue Saint-Martin,true,false,false
+MontrΘal, STANLEY LE CENTRE SHERATON, 1201   Boulevard RenΘ-LΘvesque Ouest,true,false,false
+MontrΘal, RESTAURANT MADAME 
+, 3181   Rue BΘlanger,true,true,false
+MontrΘal, LA PREP, 1100   Boulevard RenΘ-LΘvesque Ouest,true,false,true
+MontrΘal, SUSHI QUYNH ANH, 8629   Avenue Chaumont ,true,false,true
+MontrΘal-Nord, POULET ROUGE, 10640   Boulevard Pie-IX,true,false,true
+MontrΘal, OLIVE ET GOURMANDO, 351   Rue Saint-Paul Ouest,true,false,true
+MontrΘal, EPICERIE KAHWA RACHEL, 964   Rue Rachel Est,true,false,false
+Lachine, M. MI INC., 1495   Rue Notre-Dame ,true,false,true
+MontrΘal, RESTAURANT BIRU BIRU, 2170   Rue Sainte-Catherine Ouest,true,false,true
+MontrΘal, TERMINAL 1875 INC., 1875   Avenue Mont-Royal Est,true,false,false
+MontrΘal, GASPESIE BISTRO GOURMAND, 30  K29 Rue Sainte-Catherine Ouest,true,false,false
+MontrΘal, TIM HORTONS, 1220   Boulevard Saint-Jean-Baptiste,true,false,true
+MontrΘal, BOULANGERIE FANFARE, 751   Rue Jarry Est,true,false,false
+MontrΘal, PIZZA BOUQUET, 45   Rue Beaubien Est,true,false,false
+MontrΘal, SUSHI MART, 2000   Avenue McGill College,true,false,false
+MontrΘal, TAVERNE GASPAR, 97   Rue Commune Est,true,false,false
+Anjou, ZIBO ANJOU, 7999  L Boulevard Galeries-d'Anjou ,true,false,true
+Anjou, RESTAURANT L'ACADEMIE ANJOU, 7275   Boulevard Galeries-d'Anjou ,true,false,true
+MontrΘal, CAVISTE NINJA, 29   Rue Beaubien Est,true,false,false
+MontrΘal, RESTAURANT CHEZ MON GRAND PERE, 1558   Rue Fleury Est,true,true,false
+MontrΘal, POINTE DOSA, 895   Rue Jean-Talon Ouest,true,true,false
+MontrΘal, BAR A PATES LULU'S, 1346   Rue Notre-Dame Ouest,true,false,false
+Verdun, LE GODOT, 5145   Rue Wellington ,true,false,true
+Anjou, VILLA MADINA, 7500  23 Boulevard Galeries-d'Anjou ,true,false,false
+MontrΘal, OSTERIA GALLO, 7950   Rue Saint-Hubert ,true,false,true
+MontrΘal, LES DEUX FOURS RESTAURANT, 2379   Rue BΘlanger ,true,true,false
+MontrΘal, A L'APERO/LA DAMA TRAITEUR, 424   Rue Guy ,true,false,false
+montrθal, la folie, 5675   avenue monkland ,true,false,false
+MontrΘal, LES BRIDES, 10420   Rue Lajeunesse ,true,true,false
+MontrΘal, OREXI ESTIATORIO, 417  100 Rue Saint-Nicolas ,true,false,false
+MontrΘal, ASIE, 453   Avenue Viger Ouest,true,false,false
+MontrΘal, LES CAFES SECOND CUP, 895  90-490 Rue De La GauchetiΦre Ouest,true,false,false
+MontrΘal, RESTAURANT FUKURO, 2000   Avenue Mont-Royal Est,true,false,true
+MontrΘal, STARBUCKS - CINEMA BANQUE SCOTIA MONTREAL, 977   Rue Sainte-Catherine Ouest,true,false,false
+MontrΘal, RESTAURANT O THYM, 1257   Rue Atateken,true,false,false
+MontrΘal, TERRASSE SUR L'AUBERGE, 97   Rue Commune Est,true,false,false
+MontrΘal, LE WOK, 1250  306 Boulevard RenΘ-LΘvesque Ouest,true,false,false
+MontrΘal, COLONEL MOUTARDE, 4418   Rue Saint-Denis ,true,false,false
