@@ -1,0 +1,152 @@
+﻿restaurant_name,mean_rating,number_of_ratings,price_tier,cuisine_label,borough,retrieval_date,review,rating,platform,restaurant_id,review_date,reviewer_id
+SUBWAY,3.0,208,10-20,Sandwiches; Fast Food,Montréal,2026-10-02,Nice customer service from the lady who answers the phone!,,Google Map,46.0,,GM46_001
+SUBWAY,3.0,208,10-20,Sandwiches; Fast Food,Montréal,2026-10-02,Said a promotion was not honored and the final price was higher than expected; criticized the service.,,Google Map,46.0,,GM46_002
+SUBWAY,3.0,208,10-20,Sandwiches; Fast Food,Montréal,2026-10-02,Reported that a pickup order was refused and that staff did not offer a helpful solution.,,Google Map,46.0,,GM46_003
+SUBWAY,3.0,208,10-20,Sandwiches; Fast Food,Montréal,2026-10-02,Said the sandwich arrived without the chicken that had been ordered.,,Google Map,46.0,,GM46_004
+SUBWAY,3.0,208,10-20,Sandwiches; Fast Food,Montréal,2026-10-02,Praised a morning employee for being kind and preparing the food carefully and cleanly.,,Google Map,46.0,,GM46_005
+SUBWAY,4.3,490+,10-20,"American, Sandwiches, Salads",Montréal,2026-10-02,Always great service !,,Uber Eats,46.0,2025-03-29,UE46_001
+SUBWAY,4.3,490+,10-20,"American, Sandwiches, Salads",Montréal,2026-10-02,its was fresh,,Uber Eats,46.0,2024-09-15,UE46_002
+SUBWAY,4.3,490+,10-20,"American, Sandwiches, Salads",Montréal,2026-10-02,love it,,Uber Eats,46.0,2024-08-10,UE46_003
+SUBWAY,4.3,490+,10-20,"American, Sandwiches, Salads",Montréal,2026-10-02,Beaucoup de variétés et en plus délicieux!,,Uber Eats,46.0,2024-07-24,UE46_004
+SUBWAY,4.3,490+,10-20,"American, Sandwiches, Salads",Montréal,2026-10-02,fresh and delicious,,Uber Eats,46.0,2023-04-07,UE46_005
+KHAO SAN RESTO THAI,4.5,600+,20-30,Thai,Montréal,2026-10-02,The food was delectable & brought joy to my heart.,5,Google Map,47.0,2026-09-06,GM47_001
+KHAO SAN RESTO THAI,4.5,600+,20-30,Thai,Montréal,2026-10-02,"Great experience, awesome service",5,Google Map,47.0,2026-09-06,GM47_002
+KHAO SAN RESTO THAI,4.5,600+,20-30,Thai,Montréal,2026-10-02,good food quality & service excellent,5,Google Map,47.0,2026-08-29,GM47_003
+KHAO SAN RESTO THAI,4.5,600+,20-30,Thai,Montréal,2026-10-02,"Praised the Thai food, especially the pineapple fried rice and curry.",5,Google Map,47.0,2026-09-28,GM47_004
+KHAO SAN RESTO THAI,4.5,600+,20-30,Thai,Montréal,2026-10-02,Found the service friendly but thought the portions were small.,4,Google Map,47.0,2026-09-27,GM47_005
+KHAO SAN RESTO THAI,4.5,1500+,20-30,Thai; Asian; Noodles,Montréal,2026-10-02,The best in town !,,Uber Eats,47.0,2026-09-28,UE47_001
+KHAO SAN RESTO THAI,4.5,1500+,20-30,Thai; Asian; Noodles,Montréal,2026-10-02,One of our favorite local places to eat at!,,Uber Eats,47.0,2026-09-04,UE47_002
+KHAO SAN RESTO THAI,4.5,1500+,20-30,Thai; Asian; Noodles,Montréal,2026-10-02,The pad Thai was amazing !!!,,Uber Eats,47.0,2026-08-11,UE47_003
+KHAO SAN RESTO THAI,4.5,1500+,20-30,Thai; Asian; Noodles,Montréal,2026-10-02,Great service!,,Uber Eats,47.0,2026-08-01,UE47_004
+KHAO SAN RESTO THAI,4.5,1500+,20-30,Thai; Asian; Noodles,Montréal,2026-10-02,Awesome,,Uber Eats,47.0,2025-04-14,UE47_005
+RESTAURANT THAI MIX,4.3,200+,10-20,Thai; Fusion,Montréal,2026-10-02,Je ne vais plus au Thai Express & j'ai trouvé une bonne alternative. Accueil très chaleureux. J'y retournerai.,5,Google Map,48.0,2026-08-14,GM48_001
+RESTAURANT THAI MIX,4.3,200+,10-20,Thai; Fusion,Montréal,2026-10-02,Described the food as delicious and generous and praised the cashier for being kind.,,Google Map,48.0,,GM48_002
+RESTAURANT THAI MIX,4.3,200+,10-20,Thai; Fusion,Montréal,2026-10-02,Reported repeated mistakes with order customizations and criticized the response from the owner.,,Google Map,48.0,,GM48_003
+RESTAURANT THAI MIX,4.3,200+,10-20,Thai; Fusion,Montréal,2026-10-02,"Liked the food, found the owners kind, and recommended the fried banana.",,Google Map,48.0,,GM48_004
+RESTAURANT THAI MIX,4.3,200+,10-20,Thai; Fusion,Montréal,2026-10-02,Praised the food along with fast and welcoming service.,,Google Map,48.0,,GM48_005
+RESTAURANT THAI MIX,4.7,220+,10-20,Thai; Asian; Noodles,Montréal,2026-10-02,"Toujours un bon choix de commander chez Thai Mix, proprio super gentils et la nourriture super bonnes",,Uber Eats,48.0,2024-01-14,UE48_001
+RESTAURANT THAI MIX,4.7,220+,10-20,Thai; Asian; Noodles,Montréal,2026-10-02,Flavour is perfect,,Uber Eats,48.0,2023-06-13,UE48_002
+RESTAURANT THAI MIX,4.6,200+,10-20,Asian,Montréal,2026-10-02,"Always good, Quality A1, Been a customer for years",Loved,DoorDash,48.0,2024-05-11,DD48_001
+CAFE CANTINA,4.4,500+,20-30,Mexican,Montréal,2026-10-02,Absolutely the best burrito I ever had in my life,5,Google Map,49.0,2026-05-27,GM49_001
+CAFE CANTINA,4.4,500+,20-30,Mexican,Montréal,2026-10-02,Soupe à l'oignon absolument délicieuse!,5,Google Map,49.0,2026-03-17,GM49_002
+CAFE CANTINA,4.4,500+,20-30,Mexican,Montréal,2026-10-02,"Awesome food, kind staff, great music.",5,Google Map,49.0,,GM49_003
+CAFE CANTINA,4.4,500+,20-30,Mexican,Montréal,2026-10-02,Liked the people and atmosphere but felt the burrito was too expensive for what it contained.,3,Google Map,49.0,2026-09-29,GM49_004
+CAFE CANTINA,4.4,500+,20-30,Mexican,Montréal,2026-10-02,"Praised the welcoming service, Mexican flavors, and overall value.",5,Google Map,49.0,2026-08-24,GM49_005
+CAFE CANTINA,4.5,600+,20-30,Mexican; Latin American; New Mexican,Montréal,2026-10-02,"Perfect, thank you",,Uber Eats,49.0,2025-11-16,UE49_001
+CAFE CANTINA,4.5,600+,20-30,Mexican; Latin American; New Mexican,Montréal,2026-10-02,Tasty and good portions,,Uber Eats,49.0,2024-12-15,UE49_002
+CAFE CANTINA,4.5,600+,20-30,Mexican; Latin American; New Mexican,Montréal,2026-10-02,best burrito there is!,,Uber Eats,49.0,2024-08-14,UE49_003
+CAFE CANTINA,4.5,600+,20-30,Mexican; Latin American; New Mexican,Montréal,2026-10-02,"Great tasting, authentic, fresh, affordable",,Uber Eats,49.0,2024-04-26,UE49_004
+CAFE CANTINA,4.5,600+,20-30,Mexican; Latin American; New Mexican,Montréal,2026-10-02,That was incredibly delicious! We really loved it :),,Uber Eats,49.0,2024-02-26,UE49_005
+TACOS NATION,4.5,700+,10-20,French tacos; Fast Food; Poutine,Montréal,2026-10-02,Le services est rapide & le personnel est très accueillant. La nourriture est toute autant bonne!,5,Google Map,50.0,2026-09-07,GM50_001
+TACOS NATION,4.5,700+,10-20,French tacos; Fast Food; Poutine,Montréal,2026-10-02,Très délicieux & Très serviable & trop,5,Google Map,50.0,2026-08-29,GM50_002
+TACOS NATION,4.5,700+,10-20,French tacos; Fast Food; Poutine,Montréal,2026-10-02,Enjoyed an XL mixed taco and praised the seasoned meat and cheese sauce.,5,Google Map,50.0,2026-09-24,GM50_003
+TACOS NATION,4.5,700+,10-20,French tacos; Fast Food; Poutine,Montréal,2026-10-02,Called the tacos excellent and especially liked the gratinated options.,5,Google Map,50.0,2026-09-20,GM50_004
+TACOS NATION,4.5,700+,10-20,French tacos; Fast Food; Poutine,Montréal,2026-10-02,Was not impressed by the salad but appreciated receiving an extra crepe.,4,Google Map,50.0,2026-09-19,GM50_005
+TACOS NATION,4.3,3000+,10-20,Halal; European; Fast Food; Poutine; French tacos; Tacos,Montréal,2026-10-02,Les meilleurs 🔥💪,,Uber Eats,50.0,2026-09-24,UE50_001
+TACOS NATION,4.3,3000+,10-20,Halal; European; Fast Food; Poutine; French tacos; Tacos,Montréal,2026-10-02,Il manque le coca,,Uber Eats,50.0,2026-08-30,UE50_002
+TACOS NATION,4.3,3000+,10-20,Halal; European; Fast Food; Poutine; French tacos; Tacos,Montréal,2026-10-02,j’ai retrouvé des os dans le tacos,,Uber Eats,50.0,2026-08-09,UE50_003
+TACOS NATION,4.3,3000+,10-20,Halal; European; Fast Food; Poutine; French tacos; Tacos,Montréal,2026-10-02,"Everything was delicious. Great quality, delivery and professionalism.",,Uber Eats,50.0,2025-12-25,UE50_004
+TACOS NATION,4.3,3000+,10-20,Halal; European; Fast Food; Poutine; French tacos; Tacos,Montréal,2026-10-02,Très bon,,Uber Eats,50.0,2025-05-03,UE50_005
+CORA DEJEUNERS,3.9,1900+,20-30,Breakfast; Crepes,Montréal,2026-10-02,"Très bons petits déjeuners, un peu cher mais très bon service.",4,Google Map,51.0,2026-09-01,GM51_001
+CORA DEJEUNERS,3.9,1900+,20-30,Breakfast; Crepes,Montréal,2026-10-02,Ce restaurant est merdique,1,Google Map,51.0,2026-08-25,GM51_002
+CORA DEJEUNERS,3.9,1900+,20-30,Breakfast; Crepes,Montréal,2026-10-02,"Très bon service, serveuse très sympa",5,Google Map,51.0,2026-08-20,GM51_003
+CORA DEJEUNERS,3.9,1900+,20-30,Breakfast; Crepes,Montréal,2026-10-02,"Was pleasantly surprised by the friendly service, clean kitchen, and hot, tasty breakfast.",5,Google Map,51.0,,GM51_004
+CORA DEJEUNERS,3.9,1900+,20-30,Breakfast; Crepes,Montréal,2026-10-02,Complained that the potatoes seemed old and the bacon was cold and overcooked.,3,Google Map,51.0,,GM51_005
+CORA DEJEUNERS,4.3,1500+,20-30,Breakfast and Brunch; Canadian; Crepe,Montréal,2026-10-02,Trés bon service,,Uber Eats,51.0,2026-05-09,UE51_001
+CORA DEJEUNERS,4.3,1500+,20-30,Breakfast and Brunch; Canadian; Crepe,Montréal,2026-10-02,Il ont gentiment modifié une de mes poutine de façon à ce qu’elle me plaise!,,Uber Eats,51.0,2026-01-26,UE51_002
+CORA DEJEUNERS,4.3,1500+,20-30,Breakfast and Brunch; Canadian; Crepe,Montréal,2026-10-02,Yummm,,Uber Eats,51.0,2025-06-03,UE51_003
+CORA DEJEUNERS,4.3,1500+,20-30,Breakfast and Brunch; Canadian; Crepe,Montréal,2026-10-02,good,,Uber Eats,51.0,2024-10-03,UE51_004
+CORA DEJEUNERS,4.3,1500+,20-30,Breakfast and Brunch; Canadian; Crepe,Montréal,2026-10-02,Amazing chocolate crepes!,,Uber Eats,51.0,2024-05-14,UE51_005
+CORA DEJEUNERS,4.1,500+,20-30,Diner,Montréal,2026-10-02,"goût très étrange,Ben et Dictine Jambon est servi sur pain hamburger, c'est infect.",Didn't like,DoorDash,51.0,2025-11-06,DD51_001
+CORA DEJEUNERS,4.1,500+,20-30,Diner,Montréal,2026-10-02,Poutine déjeuner excellent délicieux et bonne communication,Loved,DoorDash,51.0,2024-10-19,DD51_002
+RESTAURANT SAM-CHA,4.4,1200+,20-30,Korean,Montréal,2026-10-02,"Bit noisy with the open kitchen, but the creamy chicken was THE best i ever tasted.",4,Google Map,52.0,2026-08-11,GM52_001
+RESTAURANT SAM-CHA,4.4,1200+,20-30,Korean,Montréal,2026-10-02,"Praised the lunch, especially the curry fried chicken, portion sizes, and atmosphere.",5,Google Map,52.0,,GM52_002
+RESTAURANT SAM-CHA,4.4,1200+,20-30,Korean,Montréal,2026-10-02,Enjoyed the bibimbap and takoyaki and thought the restaurant offered good value.,5,Google Map,52.0,2026-09-27,GM52_003
+RESTAURANT SAM-CHA,4.4,1200+,20-30,Korean,Montréal,2026-10-02,"Reported a wait of more than an hour, a small chicken portion, and poor responsiveness from the server.",2,Google Map,52.0,2026-09-23,GM52_004
+RESTAURANT SAM-CHA,4.4,1200+,20-30,Korean,Montréal,2026-10-02,Described the restaurant as an authentic Korean spot and said they would return.,5,Google Map,52.0,2026-09-20,GM52_005
+RESTAURANT SAM-CHA,4.7,160+,20-30,Asian; Korean,Montréal,2026-10-02,Very nice and friendly. Thank you.,,Uber Eats,52.0,2026-05-31,UE52_001
+RESTAURANT SAM-CHA,4.7,160+,20-30,Asian; Korean,Montréal,2026-10-02,So delicious 😋,,Uber Eats,52.0,2026-01-27,UE52_002
+RESTAURANT SAM-CHA,4.5,50+,20-30,Korean,Montréal,2026-10-02,"Always the best, portions are right for their prices and arrives hot.",Loved,DoorDash,52.0,2025-05-27,DD52_001
+RESTAURANT LAS BRASAS,4.6,300+,10-20,Mexican; Salvadorian,Montréal,2026-10-02,Awesome food ! Great service! Loved the grape fruit jarrito !,5,Google Map,53.0,2026-08-03,GM53_001
+RESTAURANT LAS BRASAS,4.6,300+,10-20,Mexican; Salvadorian,Montréal,2026-10-02,"I recommend the birria tacos, it was so delicious 😋",5,Google Map,53.0,2026-07-31,GM53_002
+RESTAURANT LAS BRASAS,4.6,300+,10-20,Mexican; Salvadorian,Montréal,2026-10-02,"Liked the atmosphere and described the service as quick and pleasant, especially for the Wednesday taco special.",4,Google Map,53.0,2026-09-30,GM53_003
+RESTAURANT LAS BRASAS,4.6,300+,10-20,Mexican; Salvadorian,Montréal,2026-10-02,"Praised the food, warm service, and generous portions.",5,Google Map,53.0,2026-09-10,GM53_004
+RESTAURANT LAS BRASAS,4.6,300+,10-20,Mexican; Salvadorian,Montréal,2026-10-02,Found the food very good and affordable and described the service as excellent.,5,Google Map,53.0,2026-09-05,GM53_005
+RESTAURANT LAS BRASAS,4.5,800+,10-20,Latin American; Mexican; Burritos,Montréal,2026-10-02,Tacos Birria était chargé et excellent,,Uber Eats,53.0,2026-09-12,UE53_001
+RESTAURANT LAS BRASAS,4.5,800+,10-20,Latin American; Mexican; Burritos,Montréal,2026-10-02,"Excelente, fresco y delicioso",,Uber Eats,53.0,2026-05-01,UE53_002
+RESTAURANT LAS BRASAS,4.5,800+,10-20,Latin American; Mexican; Burritos,Montréal,2026-10-02,Tout était parfait pour moi. Merci,,Uber Eats,53.0,2026-04-17,UE53_003
+RESTAURANT LAS BRASAS,4.5,800+,10-20,Latin American; Mexican; Burritos,Montréal,2026-10-02,Gracias por todo! Siempre esta delicioso!,,Uber Eats,53.0,2025-12-31,UE53_004
+RESTAURANT LAS BRASAS,4.5,800+,10-20,Latin American; Mexican; Burritos,Montréal,2026-10-02,Absolutely delicious!,,Uber Eats,53.0,2025-07-06,UE53_005
+RESTAURANT LAS BRASAS,4.7,200+,10-20,Latin American,Montréal,2026-10-02,Meilleures pupusas au monde !!,Loved,DoorDash,53.0,2025-09-06,DD53_001
+RESTAURANT LAS BRASAS,4.7,200+,10-20,Latin American,Montréal,2026-10-02,"Good portion, fresh and delicious",Loved,DoorDash,53.0,2025-04-30,DD53_002
+SUSHI TIME VERDUN,3.8,400+,,Sushi,Verdun,2026-10-02,"Très bons sushis, nous avons commandé avant leur close & ils nous ont donné des sushis en plus! Gros merci!",5,Google Map,54.0,2026-08-22,GM54_001
+SUSHI TIME VERDUN,3.8,400+,,Sushi,Verdun,2026-10-02,very unprofessional stuff,1,Google Map,54.0,2026-06-20,GM54_002
+SUSHI TIME VERDUN,3.8,400+,,Sushi,Verdun,2026-10-02,"Praised the sushi for being tasty, fresh, and generously portioned with fish.",5,Google Map,54.0,2026-09-15,GM54_003
+SUSHI TIME VERDUN,3.8,400+,,Sushi,Verdun,2026-10-02,Thought the sushi was very good for the price.,4,Google Map,54.0,2026-08-26,GM54_004
+SUSHI TIME VERDUN,3.8,400+,,Sushi,Verdun,2026-10-02,"Praised the freshness, generous pieces, friendly pickup experience, and value.",5,Google Map,54.0,2026-08-23,GM54_005
+SUSHI TIME VERDUN,4.7,4000+,$,Sushi; Asian; Japanese; Group Friendly,Verdun,2026-10-02,Parfait,,Uber Eats,54.0,2026-09-16,UE54_001
+SUSHI TIME VERDUN,4.7,4000+,$,Sushi; Asian; Japanese; Group Friendly,Verdun,2026-10-02,"Manquait des choses, mais très bon",,Uber Eats,54.0,2026-09-04,UE54_002
+SUSHI TIME VERDUN,4.7,4000+,$,Sushi; Asian; Japanese; Group Friendly,Verdun,2026-10-02,Sushis were fresh and delicious!,,Uber Eats,54.0,2025-12-05,UE54_003
+SUSHI TIME VERDUN,4.7,4000+,$,Sushi; Asian; Japanese; Group Friendly,Verdun,2026-10-02,Best sushi I’ve had in a very long time,,Uber Eats,54.0,2025-11-02,UE54_004
+SUSHI TIME VERDUN,4.7,4000+,$,Sushi; Asian; Japanese; Group Friendly,Verdun,2026-10-02,Great price,,Uber Eats,54.0,2025-08-27,UE54_005
+SUSHI TIME VERDUN,4.5,100+,$$,Sushi Bar,Verdun,2026-10-02,Too bad I can't give them more than five stars.These guys are amazing excellent quality,Loved,DoorDash,54.0,2025-11-10,DD54_001
+SOUS MARINS VIET EXPRESS,4,300+,10-20,Vietnamese; Sandwiches,Verdun,2026-10-02,"The wonton soup was enjoyable, but the grilled chicken sandwich had an off-putting flavor, & I ended up discarding half of it.",3,Google Map,55.0,2026-08-12,GM55_001
+SOUS MARINS VIET EXPRESS,4,300+,10-20,Vietnamese; Sandwiches,Verdun,2026-10-02,Reported that the chicken in a banh mi did not seem fresh and raised a food-safety concern.,1,Google Map,55.0,2026-09-27,GM55_002
+SOUS MARINS VIET EXPRESS,4,300+,10-20,Vietnamese; Sandwiches,Verdun,2026-10-02,Noted smaller portions and a changed salad but still considered the grilled chicken good value for the price.,5,Google Map,55.0,2026-08-20,GM55_003
+SOUS MARINS VIET EXPRESS,4,300+,10-20,Vietnamese; Sandwiches,Verdun,2026-10-02,Praised the prices and kind service and recommended the barbecue pork sandwich.,5,Google Map,55.0,2026-07-25,GM55_004
+SOUS MARINS VIET EXPRESS,4,300+,10-20,Vietnamese; Sandwiches,Verdun,2026-10-02,Praised the smiling staff and said the sandwiches were delicious.,5,Google Map,55.0,2026-07-25,GM55_005
+SOUS MARINS VIET EXPRESS,4.6,1000+,10-20,Vietnamese; Noodles; Healthy; Group Friendly,Verdun,2026-10-02,Amazing vegetarian soup and banh mis. The service is always quick and their food has consistently great quality.,,Uber Eats,55.0,2026-09-08,UE55_001
+SOUS MARINS VIET EXPRESS,4.6,1000+,10-20,Vietnamese; Noodles; Healthy; Group Friendly,Verdun,2026-10-02,Vraiment excellent ! Rien à redire..,,Uber Eats,55.0,2024-04-28,UE55_002
+SOUS MARINS VIET EXPRESS,4.3,100+,10-20,Southeast Asian,Verdun,2026-10-02,"C'était degeulasse, vraiment pas bon",Didn't like,DoorDash,55.0,2026-06-22,DD55_001
+SOUS MARINS VIET EXPRESS,4.3,100+,10-20,Southeast Asian,Verdun,2026-10-02,"Degeulasse, peu de saveur tendon de poulet...",Didn't like,DoorDash,55.0,2026-04-24,DD55_002
+CAFE AUNJA,4.6,2400+,10-20,Cafe; Breakfast; Tea,Montréal,2026-10-02,Delicious breakfast & drinks! Especially loved the eggs with tomato sauce & the Persian fog tea,5,Google Map,56.0,2026-08-26,GM56_001
+CAFE AUNJA,4.6,2400+,10-20,Cafe; Breakfast; Tea,Montréal,2026-10-02,Recommended the Persian fog drink.,5,Google Map,56.0,2026-09-28,GM56_002
+CAFE AUNJA,4.6,2400+,10-20,Cafe; Breakfast; Tea,Montréal,2026-10-02,Reported waiting without service and questioned inconsistent rules about laptop use.,3,Google Map,56.0,2026-09-27,GM56_003
+CAFE AUNJA,4.6,2400+,10-20,Cafe; Breakfast; Tea,Montréal,2026-10-02,"Praised the food, cozy atmosphere, and warm staff.",5,Google Map,56.0,2026-09-27,GM56_004
+CAFE AUNJA,4.6,2400+,10-20,Cafe; Breakfast; Tea,Montréal,2026-10-02,Called the protein smoothie one of the best they had tried.,5,Google Map,56.0,2026-09-26,GM56_005
+CAFE AUNJA,4.8,1000+,10-20,Coffee and Tea; Breakfast and Brunch; Desserts; Cafe,Montréal,2026-10-02,"Excellent déjeuner, parfaitement exécuté",,Uber Eats,56.0,2024-07-14,UE56_001
+CAFE AUNJA,4.8,1000+,10-20,Coffee and Tea; Breakfast and Brunch; Desserts; Cafe,Montréal,2026-10-02,“Tahchin” dishes are exceptional. I really enjoyed it.,,Uber Eats,56.0,2024-05-04,UE56_002
+CAFE AUNJA,4.8,1000+,10-20,Coffee and Tea; Breakfast and Brunch; Desserts; Cafe,Montréal,2026-10-02,Everything is always perfect and delicious!!!,,Uber Eats,56.0,2024-03-28,UE56_003
+CAFE AUNJA,4.8,1000+,10-20,Coffee and Tea; Breakfast and Brunch; Desserts; Cafe,Montréal,2026-10-02,10/10 it’s the best coffee,,Uber Eats,56.0,2024-02-01,UE56_004
+CAFE AUNJA,4.8,1000+,10-20,Coffee and Tea; Breakfast and Brunch; Desserts; Cafe,Montréal,2026-10-02,Great!,,Uber Eats,56.0,2024-01-19,UE56_005
+CAFE AUNJA,4.7,200+,10-20,Persian,Montréal,2026-10-02,Delicious and packaged with care. Lovely discovery :) I had the tuna sandwich and sausage omelet.,,DoorDash,56.0,2023-02-17,DD56_001
+BOUSTAN LASALLE,4.1,900+,10-20,Lebanese; Middle Eastern; Mediterranean,LaSalle,2026-10-02,I only got 3-4 chicken pieces in my shawarma. Very disappointed about this boustan,1,Google Map,57.0,2026-07-30,GM57_001
+BOUSTAN LASALLE,4.1,900+,10-20,Lebanese; Middle Eastern; Mediterranean,LaSalle,2026-10-02,Really good customer service food was fantastic would come here again,5,Google Map,57.0,2026-07-25,GM57_002
+BOUSTAN LASALLE,4.1,900+,10-20,Lebanese; Middle Eastern; Mediterranean,LaSalle,2026-10-02,"Called this their preferred Boustan location and praised the quick, fresh food.",5,Google Map,57.0,,GM57_003
+BOUSTAN LASALLE,4.1,900+,10-20,Lebanese; Middle Eastern; Mediterranean,LaSalle,2026-10-02,Praised the food as tasty and quick and described the restaurant as clean and reliable for Lebanese food.,5,Google Map,57.0,,GM57_004
+BOUSTAN LASALLE,4.1,900+,10-20,Lebanese; Middle Eastern; Mediterranean,LaSalle,2026-10-02,"Liked the restaurant, fair prices, and daily special.",4,Google Map,57.0,2026-09-30,GM57_005
+BOUSTAN LASALLE,4.5,9000+,10-20,Sandwiches; American; Healthy; Vegetarian Friendly; Comfort Food; Family Friendly,LaSalle,2026-10-02,No garlic sauce or hummus,,Uber Eats,57.0,2026-09-27,UE57_001
+BOUSTAN LASALLE,4.5,9000+,10-20,Sandwiches; American; Healthy; Vegetarian Friendly; Comfort Food; Family Friendly,LaSalle,2026-10-02,Great and tasty ☺️,,Uber Eats,57.0,2026-09-26,UE57_002
+BOUSTAN LASALLE,4.5,9000+,10-20,Sandwiches; American; Healthy; Vegetarian Friendly; Comfort Food; Family Friendly,LaSalle,2026-10-02,No pita. No harissa sauce.,,Uber Eats,57.0,2026-09-22,UE57_003
+BOUSTAN LASALLE,4.5,9000+,10-20,Sandwiches; American; Healthy; Vegetarian Friendly; Comfort Food; Family Friendly,LaSalle,2026-10-02,Staff is really good,,Uber Eats,57.0,2026-08-31,UE57_004
+BOUSTAN LASALLE,4.5,9000+,10-20,Sandwiches; American; Healthy; Vegetarian Friendly; Comfort Food; Family Friendly,LaSalle,2026-10-02,missing pita,,Uber Eats,57.0,2026-07-11,UE57_005
+LOUMI,4.7,800+,10-20,Grilled Cheese; Comfort Food; Sandwiches,Montréal,2026-10-02,Très bonne expérience!!!,5,Google Map,58.0,2026-08-26,GM58_001
+LOUMI,4.7,800+,10-20,Grilled Cheese; Comfort Food; Sandwiches,Montréal,2026-10-02,I've had a nice experience here. The food & service are great! It made my day in Montreal.,5,Google Map,58.0,2026-08-18,GM58_002
+LOUMI,4.7,800+,10-20,Grilled Cheese; Comfort Food; Sandwiches,Montréal,2026-10-02,"Praised the halloumi, drinks, watermelon salad, and presentation.",5,Google Map,58.0,2026-09-20,GM58_003
+LOUMI,4.7,800+,10-20,Grilled Cheese; Comfort Food; Sandwiches,Montréal,2026-10-02,Strongly disliked the food and felt the halloumi was thin and the experience overhyped.,1,Google Map,58.0,2026-09-12,GM58_004
+LOUMI,4.7,800+,10-20,Grilled Cheese; Comfort Food; Sandwiches,Montréal,2026-10-02,"Liked the trio and cookie, praising both the quantity and the service.",5,Google Map,58.0,2026-09-11,GM58_005
+LOUMI,4.6,1000+,10-20,Fast Food; Middle Eastern; Mediterranean; Salads; Chicken; Comfort Food; Halal,Montréal,2026-10-02,"Super bon, un délice, merci",5,Uber Eats,58.0,2025-01-23,UE58_001
+LOUMI,4.6,1000+,10-20,Fast Food; Middle Eastern; Mediterranean; Salads; Chicken; Comfort Food; Halal,Montréal,2026-10-02,The food taste so good.,5,Uber Eats,58.0,2024-11-14,UE58_002
+LOUMI,4.6,1000+,10-20,Fast Food; Middle Eastern; Mediterranean; Salads; Chicken; Comfort Food; Halal,Montréal,2026-10-02,C’EST TELLEMENT BON!!! Méga découverte pour moi et mes collègues!,5,Uber Eats,58.0,2024-07-25,UE58_003
+LOUMI,4.6,1000+,10-20,Fast Food; Middle Eastern; Mediterranean; Salads; Chicken; Comfort Food; Halal,Montréal,2026-10-02,Amazing as always !,5,Uber Eats,58.0,2024-06-20,UE58_004
+LOUMI,4.6,1000+,10-20,Fast Food; Middle Eastern; Mediterranean; Salads; Chicken; Comfort Food; Halal,Montréal,2026-10-02,Delicious,5,Uber Eats,58.0,2024-04-23,UE58_005
+PIZZA NINO,4.4,700+,20-30,Pizza; Italian,Montréal,2026-10-02,"Absolutely amazing, staff was great too",5,Google Map,59.0,2026-07-29,GM59_001
+PIZZA NINO,4.4,700+,20-30,Pizza; Italian,Montréal,2026-10-02,La meilleure pizza en ville & de loin !,5,Google Map,59.0,2026-07-09,GM59_002
+PIZZA NINO,4.4,700+,20-30,Pizza; Italian,Montréal,2026-10-02,Very nice service & good food.,5,Google Map,59.0,2026-05-30,GM59_003
+PIZZA NINO,4.4,700+,20-30,Pizza; Italian,Montréal,2026-10-02,Great local Italian restaurant,4,Google Map,59.0,2026-04-03,GM59_004
+PIZZA NINO,4.4,700+,20-30,Pizza; Italian,Montréal,2026-10-02,Called it one of the best pizza spots in Montreal and praised both the pizza and friendly staff.,5,Google Map,59.0,2026-09-20,GM59_005
+PIZZA NINO,4.6,470+,20-30,"Pizza, American, Italian",Montréal,2026-10-02,Great service! Delicious pizza!,,Uber Eats,59.0,2025-04-23,UE59_001
+PIZZA NINO,4.6,470+,20-30,"Pizza, American, Italian",Montréal,2026-10-02,satisfaction like usual never disappoint,,Uber Eats,59.0,2024-10-03,UE59_002
+PIZZA NINO,4.6,470+,20-30,"Pizza, American, Italian",Montréal,2026-10-02,best pizza in ville-emard,,Uber Eats,59.0,2024-06-24,UE59_003
+PIZZA NINO,4.6,470+,20-30,"Pizza, American, Italian",Montréal,2026-10-02,good food,,Uber Eats,59.0,2024-05-04,UE59_004
+PIZZA NINO,4.6,470+,20-30,"Pizza, American, Italian",Montréal,2026-10-02,Meilleurs sous marins,,Uber Eats,59.0,2023-12-22,UE59_005
+RESTO BAR LA VERANDA,4.4,200+,10-20,Pizza; Greek; Pasta; Sandwiches; Burgers,Montréal-Nord,2026-10-02,"Très bon service à la table, très sympathique Dani 👍🏼",5,Google Map,60.0,2026-08-25,GM60_001
+RESTO BAR LA VERANDA,4.4,200+,10-20,Pizza; Greek; Pasta; Sandwiches; Burgers,Montréal-Nord,2026-10-02,Food is delicious I love it,5,Google Map,60.0,2026-08-03,GM60_002
+RESTO BAR LA VERANDA,4.4,200+,10-20,Pizza; Greek; Pasta; Sandwiches; Burgers,Montréal-Nord,2026-10-02,"Excellente pizza, agréablement surpris",5,Google Map,60.0,2026-07-02,GM60_003
+RESTO BAR LA VERANDA,4.4,200+,10-20,Pizza; Greek; Pasta; Sandwiches; Burgers,Montréal-Nord,2026-10-02,Sooo yummmy ♥?♥? Merci bcp,5,Google Map,60.0,2026-06-08,GM60_004
+RESTO BAR LA VERANDA,4.4,200+,10-20,Pizza; Greek; Pasta; Sandwiches; Burgers,Montréal-Nord,2026-10-02,Reported an unpleasant welcome and said a reservation request was refused.,1,Google Map,60.0,2026-09-23,GM60_005
+RESTO BAR LA VERANDA,4.8,400+,10-20,"Pizza, Italian, Pasta, Sandwich, Burgers",Montréal-Nord,2026-10-02,Thank you! Arrived in time and hot! Excellent!,,Uber Eats,60.0,2026-05-20,UE60_001
+RESTO BAR LA VERANDA,4.8,400+,10-20,"Pizza, Italian, Pasta, Sandwich, Burgers",Montréal-Nord,2026-10-02,parfait,,Uber Eats,60.0,2024-08-07,UE60_002
+RESTO BAR LA VERANDA,4.8,400+,10-20,"Pizza, Italian, Pasta, Sandwich, Burgers",Montréal-Nord,2026-10-02,Excellent subs made with pizza dough.,,Uber Eats,60.0,2023-07-16,UE60_003
+RESTO BAR LA VERANDA,4.8,400+,10-20,"Pizza, Italian, Pasta, Sandwich, Burgers",Montréal-Nord,2026-10-02,fresh and hot food,,Uber Eats,60.0,2023-03-31,UE60_004
+RESTO BAR LA VERANDA,4.4,100+,10-20,Italian,Montréal-Nord,2026-10-02,[Excerpt] everything has always im a regular at véranda and always will because of the fantastic taste after some years many resto get lazy but not …,,DoorDash,60.0,2022-01-08,DD60_001
