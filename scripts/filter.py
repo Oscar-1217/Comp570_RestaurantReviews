@@ -1,6 +1,6 @@
 import pandas as pd
 
-df = pd.read_csv("../data/businesses.csv")
+df = pd.read_csv("../data/restaurant_selection/businesses.csv")
 
 df = df[(df["type"] == "Restaurant") |
         (df["type"] == "Restaurant service rapide") |
@@ -12,4 +12,4 @@ boroughs = ["Ahuntsic-Cartierville", "Anjou", "Côte-des-Neiges-Notre-Dame-de-Gr
 df = df[(df["city"].isin(boroughs))]
 
 df = df.drop(columns=["state", "latitude", "longitude", "x", "y"])
-df.to_csv("../data/filtered_restaurants.csv", sep=',', index=False)
+df.to_csv("../data/restaurant_selection/filtered_restaurants.csv", sep=',', index=False)
