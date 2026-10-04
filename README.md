@@ -67,6 +67,16 @@ python scripts/excel_to_csv.py
 
 Converts `.xlsx` files in `data/manual_corrections/` to CSV in `data/unified/`, using `Corrected Data` or the only sheet. Existing CSV files are replaced; dates and empty values are preserved.
 
+To control merge order, name the Excel files with two-digit prefixes, such as `01_oscar_reviews.xlsx`, `02_vishvak_reviews.xlsx`, `03_winnie_reviews.xlsx`, and `04_balaji_reviews.xlsx`. Conversion preserves the filename: `01_oscar_reviews.xlsx` becomes `01_oscar_reviews.csv`. When renaming existing workbooks, remove their old unprefixed CSV exports from `data/unified/` to avoid merging both copies.
+
+## Merge review datasets
+
+```bash
+python scripts/merge_reviews.py
+```
+
+Combines CSV files in `data/unified/` in filename order into `data/merged_reviews.csv`, preserving all rows and values. Existing output is replaced.
+
 ## Data collection strategy
 
 ### Select restaurants
