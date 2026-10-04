@@ -34,49 +34,6 @@ data/
 
 `restaurant_selection/` contains `businesses.csv`, `filtered_restaurants.csv`, `missing.csv`, `out_dated.csv`, and `sampled.csv`.
 
-## Review attributes
-
-The unified CSV files use these 14 attributes in the following order:
-
-| Attribute            | Description                                                                                                                                             |
-| -------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| `restaurant_name`    | Restaurant name.                                                                                                                                        |
-| `mean_rating`        | Restaurant's overall rating on the specified platform, distinct from an individual review's rating.                                                     |
-| `number_of_ratings`  | Platform-reported rating count; for a count such as `100+`, stores `100`.                                                                               |
-| `ratings_count_type` | `exact` for an exact count; `lower_bound` for a count reported as a minimum, such as `100+`.                                                            |
-| `price_tier`         | Platform-reported price range or tier, for example `10-20`.                                                                                             |
-| `cuisine_label`      | Cuisine or category labels, separated by English commas without surrounding spaces, for example `Sushi,Japanese,Asian`.                                 |
-| `borough`            | Restaurant's borough or locality, for example `Anjou` or `Montréal`.                                                                                    |
-| `retrieval_date`     | Date the data was collected, in `YYYY-MM-DD` format.                                                                                                    |
-| `review`             | Text of an individual review.                                                                                                                           |
-| `rating`             | Individual review's rating: numeric stars or a platform label such as `Loved`, `Liked`, or `Didn't like`.                                               |
-| `platform`           | Source platform: `Google Maps`, `Uber Eats`, or `DoorDash`.                                                                                             |
-| `restaurant_id`      | Restaurant identifier in this dataset, shared across its platform records.                                                                              |
-| `review_date`        | Review's publication date: `YYYY-MM-DD`, or `YYYY-MM` when only the month is known.                                                                     |
-| `reviewer_id`        | Dataset-assigned review identifier, for example `GM31_001`; prefixes `GM`, `UE`, and `DD` identify the platform. This is not the reviewer's account ID. |
-
-Empty cells indicate unavailable information. Rows containing only platform-level restaurant information leave `review`, `rating`, `review_date`, and `reviewer_id` empty.
-
-## Export Excel reviews to CSV
-
-Run from the project root:
-
-```bash
-python scripts/excel_to_csv.py
-```
-
-Converts `.xlsx` files in `data/manual_corrections/` to CSV in `data/unified/`, using `Corrected Data` or the only sheet. Existing CSV files are replaced; dates and empty values are preserved.
-
-To control merge order, name the Excel files with two-digit prefixes, such as `01_oscar_reviews.xlsx`, `02_vishvak_reviews.xlsx`, `03_winnie_reviews.xlsx`, and `04_balaji_reviews.xlsx`. Conversion preserves the filename: `01_oscar_reviews.xlsx` becomes `01_oscar_reviews.csv`. When renaming existing workbooks, remove their old unprefixed CSV exports from `data/unified/` to avoid merging both copies.
-
-## Merge review datasets
-
-```bash
-python scripts/merge_reviews.py
-```
-
-Combines CSV files in `data/unified/` in filename order into `data/merged_reviews.csv`, preserving all rows and values. Existing output is replaced.
-
 ## Data collection strategy
 
 ### Select restaurants
@@ -121,3 +78,46 @@ Keep original review CSV files in `data/raw/`. Use Excel workbooks in `data/manu
 Each restaurant should have a record for all three platforms. When no reviews are available on a platform, retain one row with its basic restaurant information and leave the review, rating, review date, and reviewer ID empty.
 
 Separate multiple cuisine labels with an English comma without surrounding spaces, for example `Sushi,Japanese,Asian`. Preserve spaces within individual labels, such as `Middle Eastern`.
+
+## Review attributes
+
+The unified CSV files use these 14 attributes in the following order:
+
+| Attribute            | Description                                                                                                                                             |
+| -------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `restaurant_name`    | Restaurant name.                                                                                                                                        |
+| `mean_rating`        | Restaurant's overall rating on the specified platform, distinct from an individual review's rating.                                                     |
+| `number_of_ratings`  | Platform-reported rating count; for a count such as `100+`, stores `100`.                                                                               |
+| `ratings_count_type` | `exact` for an exact count; `lower_bound` for a count reported as a minimum, such as `100+`.                                                            |
+| `price_tier`         | Platform-reported price range or tier, for example `10-20`.                                                                                             |
+| `cuisine_label`      | Cuisine or category labels, separated by English commas without surrounding spaces, for example `Sushi,Japanese,Asian`.                                 |
+| `borough`            | Restaurant's borough or locality, for example `Anjou` or `Montréal`.                                                                                    |
+| `retrieval_date`     | Date the data was collected, in `YYYY-MM-DD` format.                                                                                                    |
+| `review`             | Text of an individual review.                                                                                                                           |
+| `rating`             | Individual review's rating: numeric stars or a platform label such as `Loved`, `Liked`, or `Didn't like`.                                               |
+| `platform`           | Source platform: `Google Maps`, `Uber Eats`, or `DoorDash`.                                                                                             |
+| `restaurant_id`      | Restaurant identifier in this dataset, shared across its platform records.                                                                              |
+| `review_date`        | Review's publication date: `YYYY-MM-DD`, or `YYYY-MM` when only the month is known.                                                                     |
+| `reviewer_id`        | Dataset-assigned review identifier, for example `GM31_001`; prefixes `GM`, `UE`, and `DD` identify the platform. This is not the reviewer's account ID. |
+
+Empty cells indicate unavailable information. Rows containing only platform-level restaurant information leave `review`, `rating`, `review_date`, and `reviewer_id` empty.
+
+## Export Excel reviews to CSV
+
+Run from the project root:
+
+```bash
+python scripts/excel_to_csv.py
+```
+
+Converts `.xlsx` files in `data/manual_corrections/` to CSV in `data/unified/`, using `Corrected Data` or the only sheet. Existing CSV files are replaced; dates and empty values are preserved.
+
+To control merge order, name the Excel files with two-digit prefixes, such as `01_oscar_reviews.xlsx`, `02_vishvak_reviews.xlsx`, `03_winnie_reviews.xlsx`, and `04_balaji_reviews.xlsx`. Conversion preserves the filename: `01_oscar_reviews.xlsx` becomes `01_oscar_reviews.csv`. When renaming existing workbooks, remove their old unprefixed CSV exports from `data/unified/` to avoid merging both copies.
+
+## Merge review datasets
+
+```bash
+python scripts/merge_reviews.py
+```
+
+Combines CSV files in `data/unified/` in filename order into `data/merged_reviews.csv`, preserving all rows and values. Existing output is replaced.
