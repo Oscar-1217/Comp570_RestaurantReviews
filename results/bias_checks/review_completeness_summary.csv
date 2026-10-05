@@ -1,0 +1,4 @@
+platform,restaurants,total_usable_reviews,mean_per_restaurant,median_per_restaurant,restaurants_with_5_reviews,percent_with_5_reviews,restaurants_with_0_reviews
+Google Maps,60,300,5.0,5.0,59,98.33,0
+Uber Eats,60,219,3.65,5.0,35,58.33,3
+DoorDash,60,90,1.5,1.0,7,11.67,25

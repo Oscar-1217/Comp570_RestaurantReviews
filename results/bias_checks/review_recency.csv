@@ -1,0 +1,4 @@
+platform,reviews_with_dates,mean_age_days,median_age_days,mean_age_months,median_age_months
+DoorDash,90,633.26,520.5,20.8,17.1
+Google Maps,296,97.75,45.0,3.21,1.48
+Uber Eats,219,428.93,320.0,14.09,10.51

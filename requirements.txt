@@ -1,2 +1,4 @@
 openpyxl
 pandas
+matplotlib
+numpy

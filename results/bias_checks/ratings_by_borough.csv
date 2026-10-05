@@ -1,0 +1,16 @@
+borough,platform,restaurants,rating_mean,rating_sd
+Anjou,DoorDash,1,4.2,
+Anjou,Google Maps,2,3.1,0.141
+Anjou,Uber Eats,2,4.4,0.141
+LaSalle,DoorDash,3,4.633,0.252
+LaSalle,Google Maps,3,4.1,0.7
+LaSalle,Uber Eats,3,4.467,0.252
+Montréal,DoorDash,47,4.413,0.269
+Montréal,Google Maps,48,4.229,0.503
+Montréal,Uber Eats,49,4.51,0.217
+Montréal-Nord,DoorDash,4,4.225,0.263
+Montréal-Nord,Google Maps,4,4.075,0.655
+Montréal-Nord,Uber Eats,4,4.45,0.351
+Verdun,DoorDash,2,4.4,0.141
+Verdun,Google Maps,2,3.9,0.141
+Verdun,Uber Eats,2,4.65,0.071

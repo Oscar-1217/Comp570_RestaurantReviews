@@ -121,3 +121,25 @@ python scripts/merge_reviews.py
 ```
 
 Combines CSV files in `data/unified/` in filename order into `data/merged_reviews.csv`, preserving all rows and values. Existing output is replaced.
+
+## Generate bias checks
+
+```bash
+python scripts/bias_checks.py
+```
+
+This writes PDF figures and their underlying CSV tables to
+`results/bias_checks` for review recency, review completeness, borough and
+cuisine representation, review length, and displayed platform ratings by
+borough and cuisine.
+
+## Run rating integrity check
+
+```bash
+python scripts/integrity_check.py
+```
+
+This compares the mean of collected numeric individual ratings with the
+displayed platform mean for each restaurant/platform and saves it into
+`results/integrity_check/integrity_summary.csv`. DoorDash categorical ratings
+are not converted to an arbitrary numeric scale.
