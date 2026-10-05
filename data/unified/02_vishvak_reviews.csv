@@ -98,18 +98,18 @@ PAN AMERICAN PIZZA,4.5,700,lower_bound,20-60,"Pizza,American,Italian",Montréal,
 PAN AMERICAN PIZZA,4.5,700,lower_bound,20-60,"Pizza,American,Italian",Montréal,2026-10-01,Excellent deep dish pizza. My new go to pizza place!,5,Uber Eats,24,2024-03-16,UE24_003
 PAN AMERICAN PIZZA,4.5,700,lower_bound,20-60,"Pizza,American,Italian",Montréal,2026-10-01,wow wow wow,5,Uber Eats,24,2024-01-27,UE24_004
 PAN AMERICAN PIZZA,4.5,700,lower_bound,20-60,"Pizza,American,Italian",Montréal,2026-10-01,Pizza Perfection. No Cap.,5,Uber Eats,24,2024-01-14,UE24_005
-MANCHU WOK,3.2,103,exact,,Chinese,Anjou,2026-10-01,I just ordered on uber and the restaurant didn’t put my général tao 😒😒😒😒😒 what the hell,1,Google Maps,25,2026-09,GM25_001
-MANCHU WOK,3.2,103,exact,,Chinese,Anjou,2026-10-01,Always delicious and with great service!,5,Google Maps,25,2026-09,GM25_002
-MANCHU WOK,3.2,103,exact,,Chinese,Anjou,2026-10-01,"The woman who served us at the counter didn't give me time to make my choice; she pressured me as if there was a huge line behind me, even though there were only two of us. Disappointed, disappointed, disappointed!",1,Google Maps,25,2026-06,GM25_003
-MANCHU WOK,3.2,103,exact,,Chinese,Anjou,2026-10-01,"Their service is good, but the food is very salty.",3,Google Maps,25,2026-06,GM25_004
-MANCHU WOK,3.2,103,exact,,Chinese,Anjou,2026-10-01,"By far the worst “chinese” fast food ive ever eaten in my life, everything was overpowered by too much black pepper, everything tasted the same and very strong, not fresh, absolutely disgusting.",1,Google Maps,25,2026-05,GM25_005
-MANCHU WOK,4.2,100,lower_bound,,Chinese,Anjou,2026-10-01,Absolutely yummy love the real vegetables it's amazing,Loved,DoorDash,25,2025-09-25,DD25_001
-MANCHU WOK,4.2,100,lower_bound,,Chinese,Anjou,2026-10-01,Best general Tao ever yummy,Loved,DoorDash,25,2025-06-03,DD25_002
-MANCHU WOK,4.5,1000,lower_bound,,"Asian,Asian Fusion,Chinese",Anjou,2026-10-01,"An excellent, hot, and well-prepared meal",5,Uber Eats,25,2026-07-29,UE25_001
-MANCHU WOK,4.5,1000,lower_bound,,"Asian,Asian Fusion,Chinese",Anjou,2026-10-01,"It's really, really good—thank you so much! Every time I order, it's almost like I'm eating right there.",5,Uber Eats,25,2026-07-23,UE25_002
-MANCHU WOK,4.5,1000,lower_bound,,"Asian,Asian Fusion,Chinese",Anjou,2026-10-01,"Good quantity, good quality and good price",5,Uber Eats,25,2024-09-12,UE25_003
-MANCHU WOK,4.5,1000,lower_bound,,"Asian,Asian Fusion,Chinese",Anjou,2026-10-01,I love chicken with honey sauce—it's so good!,5,Uber Eats,25,2024-09-04,UE25_004
-MANCHU WOK,4.5,1000,lower_bound,,"Asian,Asian Fusion,Chinese",Anjou,2026-10-01,Delicious Honey Garlic Chicken and General Tao Chicken!,5,Uber Eats,25,2024-03-15,UE25_005
+MANCHU WOK,3.2,103,exact,10-20,Chinese,Anjou,2026-10-01,I just ordered on uber and the restaurant didn’t put my général tao 😒😒😒😒😒 what the hell,1,Google Maps,25,2026-09,GM25_001
+MANCHU WOK,3.2,103,exact,10-20,Chinese,Anjou,2026-10-01,Always delicious and with great service!,5,Google Maps,25,2026-09,GM25_002
+MANCHU WOK,3.2,103,exact,10-20,Chinese,Anjou,2026-10-01,"The woman who served us at the counter didn't give me time to make my choice; she pressured me as if there was a huge line behind me, even though there were only two of us. Disappointed, disappointed, disappointed!",1,Google Maps,25,2026-06,GM25_003
+MANCHU WOK,3.2,103,exact,10-20,Chinese,Anjou,2026-10-01,"Their service is good, but the food is very salty.",3,Google Maps,25,2026-06,GM25_004
+MANCHU WOK,3.2,103,exact,10-20,Chinese,Anjou,2026-10-01,"By far the worst “chinese” fast food ive ever eaten in my life, everything was overpowered by too much black pepper, everything tasted the same and very strong, not fresh, absolutely disgusting.",1,Google Maps,25,2026-05,GM25_005
+MANCHU WOK,4.2,100,lower_bound,10-20,Chinese,Anjou,2026-10-01,Absolutely yummy love the real vegetables it's amazing,Loved,DoorDash,25,2025-09-25,DD25_001
+MANCHU WOK,4.2,100,lower_bound,10-20,Chinese,Anjou,2026-10-01,Best general Tao ever yummy,Loved,DoorDash,25,2025-06-03,DD25_002
+MANCHU WOK,4.5,1000,lower_bound,10-20,"Asian,Asian Fusion,Chinese",Anjou,2026-10-01,"An excellent, hot, and well-prepared meal",5,Uber Eats,25,2026-07-29,UE25_001
+MANCHU WOK,4.5,1000,lower_bound,10-20,"Asian,Asian Fusion,Chinese",Anjou,2026-10-01,"It's really, really good—thank you so much! Every time I order, it's almost like I'm eating right there.",5,Uber Eats,25,2026-07-23,UE25_002
+MANCHU WOK,4.5,1000,lower_bound,10-20,"Asian,Asian Fusion,Chinese",Anjou,2026-10-01,"Good quantity, good quality and good price",5,Uber Eats,25,2024-09-12,UE25_003
+MANCHU WOK,4.5,1000,lower_bound,10-20,"Asian,Asian Fusion,Chinese",Anjou,2026-10-01,I love chicken with honey sauce—it's so good!,5,Uber Eats,25,2024-09-04,UE25_004
+MANCHU WOK,4.5,1000,lower_bound,10-20,"Asian,Asian Fusion,Chinese",Anjou,2026-10-01,Delicious Honey Garlic Chicken and General Tao Chicken!,5,Uber Eats,25,2024-03-15,UE25_005
 PARFUMS DE PERSE,4.8,659,exact,10-30,Restaurant,Montréal,2026-10-01,"Very informal atmosphere which is good for informal meal with friends. It feels like one of those restaurants of another culture that brings you straight to the corresponding country. The food is very tasty and it meets my expectations of what a Persian dish tastes like, BUT the customer service is simply disappointing and completely kills the experience! Although I was alone with few clients, the owner was more busy to take care and talk with his friends sitting at the table playing some board game, looking at his smartphone rather than taking care of customers that had already finished. Me included. Spent too long time for a short meal.",1,Google Maps,26,2026-09-30,GM26_001
 PARFUMS DE PERSE,4.8,659,exact,10-30,Restaurant,Montréal,2026-10-01,A fantastic welcome and an excellent Persian meal.,5,Google Maps,26,2026-09,GM26_002
 PARFUMS DE PERSE,4.8,659,exact,10-30,Restaurant,Montréal,2026-10-01,It's a very authentic place and the food is amazing. You can also play some backgammon while you wait for the order! Probably the best service in town.,5,Google Maps,26,2026-09,GM26_003
