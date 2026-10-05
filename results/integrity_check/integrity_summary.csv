@@ -1,4 +1,4 @@
 platform,restaurant_platform_groups,displayed_mean_rating_mean,displayed_mean_rating_sd,collected_mean_rating_mean,collected_mean_rating_sd,difference_mean,difference_sd,absolute_difference_mean,absolute_difference_sd
-Google Maps,59,4.163,0.539,3.804,0.924,-0.358,0.703,0.599,0.51
+Google Maps,60,4.168,0.536,3.821,0.925,-0.348,0.702,0.594,0.507
 Uber Eats,57,4.518,0.211,5.0,0.0,0.482,0.211,0.482,0.211
-Overall,116,4.337,0.447,4.392,0.889,0.055,0.67,0.542,0.395
+Overall,117,4.338,0.445,4.395,0.886,0.057,0.668,0.54,0.394
