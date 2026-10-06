@@ -1,16 +1,40 @@
 borough,platform,restaurants,rating_mean,rating_sd
+Ahuntsic-Cartierville,DoorDash,2,4.05,0.495
+Ahuntsic-Cartierville,Google Maps,2,2.7,0.283
+Ahuntsic-Cartierville,Uber Eats,2,4.15,0.212
 Anjou,DoorDash,1,4.2,
 Anjou,Google Maps,2,3.1,0.141
 Anjou,Uber Eats,2,4.4,0.141
+Côte-des-Neiges-Notre-Dame-de-Grâce,DoorDash,2,4.5,0.141
+Côte-des-Neiges-Notre-Dame-de-Grâce,Google Maps,2,4.3,0.707
+Côte-des-Neiges-Notre-Dame-de-Grâce,Uber Eats,2,4.75,0.212
 LaSalle,DoorDash,3,4.633,0.252
 LaSalle,Google Maps,3,4.1,0.7
 LaSalle,Uber Eats,3,4.467,0.252
-Montréal,DoorDash,47,4.413,0.269
-Montréal,Google Maps,49,4.235,0.499
-Montréal,Uber Eats,49,4.51,0.217
+Le Plateau-Mont-Royal,DoorDash,3,4.367,0.321
+Le Plateau-Mont-Royal,Google Maps,4,4.4,0.294
+Le Plateau-Mont-Royal,Uber Eats,4,4.475,0.15
+Le Sud-Ouest,DoorDash,5,4.32,0.409
+Le Sud-Ouest,Google Maps,5,4.08,0.396
+Le Sud-Ouest,Uber Eats,5,4.44,0.114
+Mercier-Hochelaga-Maisonneuve,DoorDash,5,4.4,0.2
+Mercier-Hochelaga-Maisonneuve,Google Maps,5,4.22,0.507
+Mercier-Hochelaga-Maisonneuve,Uber Eats,5,4.56,0.207
 Montréal-Nord,DoorDash,4,4.225,0.263
 Montréal-Nord,Google Maps,4,4.075,0.655
 Montréal-Nord,Uber Eats,4,4.45,0.351
+Rivière-des-Prairies-Pointe-aux-Trembles,DoorDash,3,4.367,0.208
+Rivière-des-Prairies-Pointe-aux-Trembles,Google Maps,3,4.067,0.493
+Rivière-des-Prairies-Pointe-aux-Trembles,Uber Eats,3,4.567,0.115
+Rosemont-La Petite-Patrie,DoorDash,5,4.64,0.055
+Rosemont-La Petite-Patrie,Google Maps,5,4.48,0.356
+Rosemont-La Petite-Patrie,Uber Eats,5,4.64,0.114
 Verdun,DoorDash,2,4.4,0.141
 Verdun,Google Maps,2,3.9,0.141
 Verdun,Uber Eats,2,4.65,0.071
+Ville-Marie,DoorDash,19,4.405,0.259
+Ville-Marie,Google Maps,20,4.345,0.362
+Ville-Marie,Uber Eats,20,4.5,0.26
+Villeray-Saint-Michel-Parc-Extension,DoorDash,3,4.533,0.208
+Villeray-Saint-Michel-Parc-Extension,Google Maps,3,4.3,0.436
+Villeray-Saint-Michel-Parc-Extension,Uber Eats,3,4.467,0.058

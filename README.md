@@ -41,7 +41,7 @@ data/
 The restaurant source is available from [Open Government Canada](https://open.canada.ca/data/en/dataset/c1d65779-d3cb-44e8-af0a-b9f2c5f7766d/resource/9d819301-b92e-4f3e-9f9e-4946fc270259).
 
 1. Filter to open businesses with type `Restaurant`, `Restaurant service rapide`, or `Casse-croûte` in Montréal and its boroughs.
-2. Randomly sample a borough, then randomly sample a restaurant within that borough.
+2. Randomly sample a restaurant from the filtered pool. The current code selects a `city` label from restaurant rows, then a restaurant with that label, giving each restaurant equal selection probability per draw.
 3. Check that the restaurant is listed on Google Maps, Uber Eats, and DoorDash.
 
 To regenerate `filtered_restaurants.csv`, run the filter from the `scripts` directory because it uses relative data paths:
@@ -61,6 +61,8 @@ python -m scripts.sample_restaurant data/restaurant_selection/filtered_restauran
 ### Team assignments
 
 The 60 restaurants in `data/restaurant_selection/sampled.csv` are divided among four team members, with 15 restaurants per person. The IDs below refer to the `id` column in `sampled.csv` and the `restaurant_id` field in the review data.
+
+`sampled.csv` uses UTF-8. Its `borough` values are classified from restaurant addresses and coordinates against [Montréal's administrative boundaries](https://open.canada.ca/data/dataset/9797a946-9da8-41ec-8815-f6b276dec7e9), using the [official borough names](https://montreal.ca/en/about), rather than the source `city` labels. Borough names use ASCII hyphens (`-`) for consistent string matching. The same borough values are used in the standardized Excel sheets and exported CSV files. The sample covers 13 boroughs and is not balanced by borough.
 
 | Team member | Restaurant IDs | Number of restaurants |
 | ----------- | -------------- | --------------------- |
@@ -91,7 +93,7 @@ The unified CSV files use these 14 attributes in the following order:
 | `ratings_count_type` | `exact` for an exact count; `lower_bound` for a count reported as a minimum, such as `100+`.                                                            |
 | `price_tier`         | Platform-reported price range or tier, for example `10-20`.                                                                                             |
 | `cuisine_label`      | Cuisine or category labels, separated by English commas without surrounding spaces, for example `Sushi,Japanese,Asian`.                                 |
-| `borough`            | Restaurant's borough or locality, for example `Anjou` or `Montréal`.                                                                                    |
+| `borough`            | Restaurant's Montréal borough, determined from its address, for example `Anjou` or `Ville-Marie`.                                                        |
 | `retrieval_date`     | Date the data was collected, in `YYYY-MM-DD` format.                                                                                                    |
 | `review`             | Text of an individual review.                                                                                                                           |
 | `rating`             | Individual review's rating: numeric stars or a platform label such as `Loved`, `Liked`, or `Didn't like`.                                               |

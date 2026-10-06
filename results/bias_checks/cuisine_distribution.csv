@@ -2,109 +2,109 @@ cuisine,restaurants,percent_of_restaurants
 Asian,11,18.33
 American,7,11.67
 Burgers,7,11.67
-Group Friendly,5,8.33
-Breakfast and Brunch,5,8.33
-Halal,5,8.33
-Sandwiches,5,8.33
 Pizza,5,8.33
 Sushi,5,8.33
+Group Friendly,5,8.33
+Halal,5,8.33
 Restaurant,5,8.33
 Japanese,5,8.33
+Breakfast and Brunch,5,8.33
+Sandwiches,5,8.33
 Comfort Food,4,6.67
-Fast Food,3,5.0
 Indian,3,5.0
-Juice and Smoothies,3,5.0
-Kebabs,3,5.0
-Salads,3,5.0
-Pizzeria,3,5.0
-Mexican restaurant,3,5.0
-Mexican,3,5.0
-Middle Eastern,3,5.0
+Fast Food,3,5.0
+Greek,3,5.0
 Healthy,3,5.0
 Italian,3,5.0
+Sandwich,3,5.0
+Salads,3,5.0
+Kebabs,3,5.0
 Lebanese,3,5.0
-Chicken,3,5.0
+Mexican,3,5.0
+Mexican restaurant,3,5.0
+Pizzeria,3,5.0
+Middle Eastern,3,5.0
+Sushi Bar,3,5.0
+Juice and Smoothies,3,5.0
 Bubble Tea,3,5.0
 Cafe,3,5.0
-Sushi Bar,3,5.0
-Sandwich,3,5.0
 Asian Fusion,3,5.0
-Greek,3,5.0
-Bakery,2,3.33
+Chicken,3,5.0
 Fast food restaurant,2,3.33
-Donuts,2,3.33
-Chinese,2,3.33
-Donut Shop,2,3.33
-Fastfood,2,3.33
-Vegetarian,2,3.33
 Portuguese,2,3.33
+Bakery,2,3.33
+Italian restaurant,2,3.33
+Vegetarian,2,3.33
+BBQ,2,3.33
 Mediterranean,2,3.33
 Kebab,2,3.33
-Sushi restaurant,2,3.33
+Chinese,2,3.33
 Thai restaurant,2,3.33
+Fastfood,2,3.33
 Coffee shop,2,3.33
-BBQ,2,3.33
-Italian restaurant,2,3.33
-Haitian,1,1.67
-Fried chicken takeaway,1,1.67
-Grocery,1,1.67
-French tacos,1,1.67
-Diner,1,1.67
-East Asian,1,1.67
-Family Meals,1,1.67
-Hamburger,1,1.67
-Breakfast restaurant,1,1.67
-Bubble Tea Shop,1,1.67
-Chinese restaurant,1,1.67
-Coffee and Tea,1,1.67
-Coffee Shop,1,1.67
-Cuban,1,1.67
-Desserts,1,1.67
-Bubble tea store,1,1.67
-African,1,1.67
-Arabian Peninsula,1,1.67
-Asian-owned,1,1.67
-Asian restaurant,1,1.67
-Black-owned,1,1.67
-Bowls,1,1.67
-Breakfast,1,1.67
-Burritos,1,1.67
-Latin American,1,1.67
-Korean,1,1.67
-Korean restaurant,1,1.67
-Hot dog,1,1.67
-Hamburger restaurant,1,1.67
-Indian takeaway,1,1.67
-Indian restaurant,1,1.67
-Portuguese restaurant,1,1.67
-Pizzaria,1,1.67
-North Indian,1,1.67
-Pastry Shop,1,1.67
-Noodles,1,1.67
-Local Grocer,1,1.67
-Lebanese restaurant,1,1.67
-Mexican-Tex-Mex,1,1.67
-Mediterranean-Levant,1,1.67
-Poutine,1,1.67
-Senegalese,1,1.67
-Soup,1,1.67
-Steak,1,1.67
-South Indian,1,1.67
-Poutinerie,1,1.67
-Quebecois,1,1.67
-Tacos,1,1.67
-South American,1,1.67
-Tex-Mex,1,1.67
-Tex Mex,1,1.67
-Traditional,1,1.67
-Turkish,1,1.67
-Turkish restaurant,1,1.67
-Thai,1,1.67
-Vegan,1,1.67
-Venezuelan,1,1.67
-Venezuelan restaurant,1,1.67
-Vietnamese restaurant,1,1.67
+Sushi restaurant,2,3.33
+Donuts,2,3.33
+Donut Shop,2,3.33
 Virtual Brand,1,1.67
 West African restaurant,1,1.67
+Portuguese restaurant,1,1.67
+Poutine,1,1.67
 middleeastern,1,1.67
+Poutinerie,1,1.67
+Quebecois,1,1.67
+Pizzaria,1,1.67
+Vietnamese restaurant,1,1.67
+Tex-Mex,1,1.67
+Venezuelan restaurant,1,1.67
+Venezuelan,1,1.67
+Tex Mex,1,1.67
+Turkish restaurant,1,1.67
+Turkish,1,1.67
+Senegalese,1,1.67
+Soup,1,1.67
+South American,1,1.67
+South Indian,1,1.67
+Traditional,1,1.67
+Steak,1,1.67
+Pastry Shop,1,1.67
+Thai,1,1.67
+Tacos,1,1.67
+Vegan,1,1.67
+African,1,1.67
+North Indian,1,1.67
+East Asian,1,1.67
+Desserts,1,1.67
+Cuban,1,1.67
+Coffee and Tea,1,1.67
+Coffee Shop,1,1.67
+Chinese restaurant,1,1.67
+Burritos,1,1.67
+Bubble tea store,1,1.67
+Bubble Tea Shop,1,1.67
+Breakfast restaurant,1,1.67
+Breakfast,1,1.67
+Bowls,1,1.67
+Black-owned,1,1.67
+Asian-owned,1,1.67
+Asian restaurant,1,1.67
+Arabian Peninsula,1,1.67
+Diner,1,1.67
+Family Meals,1,1.67
+Noodles,1,1.67
+French tacos,1,1.67
+Mexican-Tex-Mex,1,1.67
+Mediterranean-Levant,1,1.67
+Local Grocer,1,1.67
+Lebanese restaurant,1,1.67
+Latin American,1,1.67
+Korean restaurant,1,1.67
+Korean,1,1.67
+Indian takeaway,1,1.67
+Indian restaurant,1,1.67
+Hot dog,1,1.67
+Hamburger restaurant,1,1.67
+Hamburger,1,1.67
+Haitian,1,1.67
+Grocery,1,1.67
+Fried chicken takeaway,1,1.67
 sandwiches,1,1.67
