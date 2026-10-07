@@ -135,6 +135,8 @@ This writes PDF figures and their underlying CSV tables to
 cuisine representation, review length, and displayed platform ratings by
 borough and cuisine.
 
+For review recency, exact dates are used as recorded. Month-only dates are estimated as the 15th, except in the retrieval month, when the midpoint between the first day and the retrieval date is used. Ages retain fractional days; negative ages are excluded. Months are calculated as days divided by 30.44.
+
 ## Run rating integrity check
 
 ```bash

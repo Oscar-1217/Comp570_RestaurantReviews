@@ -1,4 +1,4 @@
-platform,reviews_with_dates,mean_age_days,median_age_days,mean_age_months,median_age_months
-DoorDash,90,633.26,520.5,20.8,17.1
-Google Maps,296,97.75,45.0,3.21,1.48
-Uber Eats,219,428.93,320.0,14.09,10.51
+platform,reviews_with_dates,mean_age_days,median_age_days,sd_age_days,mean_age_months,median_age_months,sd_age_months
+DoorDash,90,633.26,520.5,506.8,20.8,17.1,16.65
+Google Maps,299,95.81,18.0,192.88,3.15,0.59,6.34
+Uber Eats,219,428.93,320.0,362.86,14.09,10.51,11.92

@@ -1,4 +1,4 @@
-platform,usable_reviews,mean_words,median_words,mean_characters,median_characters
-DoorDash,90,19.43,14.5,108.36,81.0
-Google Maps,300,36.47,27.5,205.12,154.0
-Uber Eats,219,7.79,5.0,45.5,31.0
+platform,usable_reviews,mean_words,median_words,mean_characters,median_characters,sd_words,sd_characters
+DoorDash,90,19.43,14.5,108.36,81.0,16.48,90.19
+Google Maps,299,36.4,27.0,204.78,154.0,32.9,181.11
+Uber Eats,219,7.79,5.0,45.5,31.0,9.85,57.49
