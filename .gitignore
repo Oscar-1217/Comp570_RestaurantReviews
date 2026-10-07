@@ -26,3 +26,7 @@ Thumbs.db
 ~$*.xlsx
 ~$*.xls
 *.tmp
+
+# Document lock files created while open
+docs/**/.~*
+docs/**/~$*
