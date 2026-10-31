@@ -193,7 +193,7 @@ Double annotators work independently without viewing each other's labels.
 
 ### Save Excel and update CSV
 
-After saving your Excel changes, update all csvs under`data/annotation/csv/`:
+After saving your Excel changes, update all matching CSVs in `data/annotation/csv/`:
 
 ```bash
 python scripts/annotation_formats.py excel-to-csv
@@ -205,4 +205,6 @@ To update only one file:
 python scripts/annotation_formats.py excel-to-csv data/annotation/xlsx/open_coding.xlsx
 ```
 
-Excels are the main annotation files and CSVs are for analysis. The converter also supports `csv-to-excel` and custom `--input-dir` / `--output-dir` folders.
+All cells must be non-empty, and `annotation` must match one of the eight topics. Invalid data stops conversion with a file/row/field error; the failing CSV is not overwritten.
+
+Excel workbooks are the main annotation files; CSVs are for analysis. The converter also supports `csv-to-excel` and custom `--input-dir` / `--output-dir` folders.
