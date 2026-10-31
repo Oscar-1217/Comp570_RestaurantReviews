@@ -30,3 +30,6 @@ Thumbs.db
 # Document lock files created while open
 docs/**/.~*
 docs/**/~$*
+
+
+data/**/.~*
