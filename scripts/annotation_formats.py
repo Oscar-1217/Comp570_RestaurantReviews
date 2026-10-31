@@ -63,9 +63,24 @@ def csv_to_excel(csv_path, excel_path):
 
 
 def excel_to_csv(excel_path, csv_path):
-    pd.read_excel(excel_path, dtype=str, keep_default_na=False).to_csv(
-        csv_path, index=False, encoding="utf-8-sig"
-    )
+    frame = pd.read_excel(excel_path, dtype=str, keep_default_na=False)
+    filename = Path(excel_path).name
+    if "annotation" not in frame.columns:
+        raise ValueError(f"{filename}: Excel row 1, field 'annotation': missing column")
+
+    for row_number, row in enumerate(frame.itertuples(index=False, name=None), start=2):
+        for field, value in zip(frame.columns, row):
+            if not value.strip():
+                raise ValueError(
+                    f"{filename}: Excel row {row_number}, field '{field}': empty value"
+                )
+            if field == "annotation" and value not in TOPICS:
+                raise ValueError(
+                    f"{filename}: Excel row {row_number}, field 'annotation': "
+                    f"invalid topic {value!r}; choose one of TOPICS"
+                )
+
+    frame.to_csv(csv_path, index=False, encoding="utf-8-sig")
 
 
 def main():
