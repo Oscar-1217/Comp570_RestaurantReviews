@@ -22,8 +22,10 @@ TOPICS = [
 ]
 
 
-def add_annotation_dropdown(sheet):
-    column = next(cell.column for cell in sheet[1] if cell.value == "annotation")
+def add_annotation_dropdown(sheet, column_name="annotation"):
+    if sheet.max_row < 2:
+        return
+    column = next(cell.column for cell in sheet[1] if cell.value == column_name)
     letter = get_column_letter(column)
     validation = DataValidation(
         type="list", formula1='"' + ",".join(TOPICS) + '"',
@@ -65,8 +67,8 @@ def csv_to_excel(csv_path, excel_path):
 def excel_to_csv(excel_path, csv_path):
     frame = pd.read_excel(excel_path, dtype=str, keep_default_na=False)
     filename = Path(excel_path).name
-    if "annotation" not in frame.columns:
-        raise ValueError(f"{filename}: Excel row 1, field 'annotation': missing column")
+    if "annotation" not in frame.columns and "adjudication" not in frame.columns:
+        raise ValueError(f"{filename}: Excel row 1, field 'annotation' or 'adjudication': missing column")
 
     for row_number, row in enumerate(frame.itertuples(index=False, name=None), start=2):
         for field, value in zip(frame.columns, row):
@@ -74,11 +76,12 @@ def excel_to_csv(excel_path, csv_path):
                 raise ValueError(
                     f"{filename}: Excel row {row_number}, field '{field}': empty value"
                 )
-            if field == "annotation" and value not in TOPICS:
-                raise ValueError(
-                    f"{filename}: Excel row {row_number}, field 'annotation': "
-                    f"invalid topic {value!r}; choose one of TOPICS"
-                )
+            if field == "annotation" or field == "adjudication":
+                if value not in TOPICS: 
+                    raise ValueError(
+                        f"{filename}: Excel row {row_number}, field '{field}': "
+                        f"invalid topic {value!r}; choose one of TOPICS"
+                    )
 
     frame.to_csv(csv_path, index=False, encoding="utf-8-sig")
 
@@ -89,6 +92,7 @@ def main():
     parser.add_argument("files", nargs="*", type=Path)
     parser.add_argument("--input-dir", type=Path)
     parser.add_argument("--output-dir", type=Path)
+    parser.add_argument("--output", type=Path, help="Output file for a single input file")
     args = parser.parse_args()
 
     if args.direction == "excel-to-csv":
@@ -98,11 +102,18 @@ def main():
     input_dir = args.input_dir or DEFAULT_DIR / source_suffix[1:]
     output_dir = args.output_dir or DEFAULT_DIR / target_suffix[1:]
     files = args.files or sorted(input_dir.glob(f"*{source_suffix}"))
-    output_dir.mkdir(parents=True, exist_ok=True)
+    if args.output and (len(files) != 1 or args.output_dir):
+        parser.error("--output requires exactly one input file and cannot be used with --output-dir")
+    if args.output and args.output.suffix.lower() != target_suffix:
+        parser.error(f"--output must have the {target_suffix} extension")
+    for source in files:
+        if source.suffix.lower() != source_suffix:
+            parser.error(f"Input must be {source_suffix}: {source}; use --output to specify an output file")
     for source in files:
         if source.name.startswith(("~$", ".~")):
             continue
-        target = output_dir / (source.stem + target_suffix)
+        target = args.output or output_dir / (source.stem + target_suffix)
+        target.parent.mkdir(parents=True, exist_ok=True)
         convert(source, target)
         print(f"{source} -> {target}")
 
