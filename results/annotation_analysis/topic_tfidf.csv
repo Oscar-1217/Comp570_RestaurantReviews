@@ -1,0 +1,81 @@
+﻿topic,rank,word,tfidf_score
+Environment,1,place,0.2357
+Environment,2,food,0.2176
+Environment,3,atmosphere,0.2015
+Environment,4,great,0.1994
+Environment,5,cozy,0.1970
+Environment,6,service,0.1813
+Environment,7,good,0.1813
+Environment,8,welcoming,0.1642
+Environment,9,restaurant,0.1450
+Environment,10,fog,0.1362
+Food & Beverage Quality,1,good,0.3101
+Food & Beverage Quality,2,food,0.2968
+Food & Beverage Quality,3,delicious,0.2570
+Food & Beverage Quality,4,fresh,0.2278
+Food & Beverage Quality,5,chicken,0.2273
+Food & Beverage Quality,6,best,0.1639
+Food & Beverage Quality,7,excellent,0.1285
+Food & Beverage Quality,8,love,0.1220
+Food & Beverage Quality,9,really,0.1196
+Food & Beverage Quality,10,tasty,0.1164
+Order Fulfillment & Accuracy,1,service,0.2116
+Order Fulfillment & Accuracy,2,chicken,0.1986
+Order Fulfillment & Accuracy,3,order,0.1986
+Order Fulfillment & Accuracy,4,uber,0.1774
+Order Fulfillment & Accuracy,5,missing,0.1680
+Order Fulfillment & Accuracy,6,ordered,0.1577
+Order Fulfillment & Accuracy,7,good,0.1410
+Order Fulfillment & Accuracy,8,rice,0.1400
+Order Fulfillment & Accuracy,9,kalalou,0.1324
+Order Fulfillment & Accuracy,10,second,0.1324
+Other / Unspecified,1,good,0.3508
+Other / Unspecified,2,best,0.2429
+Other / Unspecified,3,togo,0.2027
+Other / Unspecified,4,thank,0.2026
+Other / Unspecified,5,perfect,0.1688
+Other / Unspecified,6,montreal,0.1508
+Other / Unspecified,7,américan,0.1352
+Other / Unspecified,8,pizzeria,0.1352
+Other / Unspecified,9,pierre,0.1352
+Other / Unspecified,10,pan,0.1352
+Portion Size & Quantity,1,portion,0.3423
+Portion Size & Quantity,2,good,0.2030
+Portion Size & Quantity,3,generous,0.1934
+Portion Size & Quantity,4,small,0.1815
+Portion Size & Quantity,5,chicken,0.1524
+Portion Size & Quantity,6,portions,0.1426
+Portion Size & Quantity,7,quantity,0.1289
+Portion Size & Quantity,8,poutine,0.1289
+Portion Size & Quantity,9,fish,0.1103
+Portion Size & Quantity,10,bowl,0.1103
+Price & Value,1,price,0.4397
+Price & Value,2,good,0.2530
+Price & Value,3,worth,0.1785
+Price & Value,4,food,0.1546
+Price & Value,5,prices,0.1407
+Price & Value,6,really,0.1405
+Price & Value,7,great,0.1405
+Price & Value,8,small,0.1100
+Price & Value,9,order,0.1055
+Price & Value,10,felt,0.1018
+Service Quality,1,service,0.4155
+Service Quality,2,food,0.2791
+Service Quality,3,great,0.1922
+Service Quality,4,good,0.1674
+Service Quality,5,tell,0.1553
+Service Quality,6,staff,0.1426
+Service Quality,7,definitely,0.1307
+Service Quality,8,friendly,0.1302
+Service Quality,9,care,0.1280
+Service Quality,10,experience,0.1178
+Speed & Timeliness,1,wait,0.2881
+Speed & Timeliness,2,fast,0.2236
+Speed & Timeliness,3,minutes,0.2161
+Speed & Timeliness,4,time,0.1989
+Speed & Timeliness,5,good,0.1790
+Speed & Timeliness,6,food,0.1790
+Speed & Timeliness,7,order,0.1742
+Speed & Timeliness,8,long,0.1677
+Speed & Timeliness,9,arrived,0.1669
+Speed & Timeliness,10,ordering,0.1397
