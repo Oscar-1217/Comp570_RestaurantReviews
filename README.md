@@ -1,6 +1,6 @@
 # Comp570_RestaurantReviews
 
-Restaurant and review data collection for COMP 570, covering Google Maps, Uber Eats, and DoorDash in Montréal.
+Restaurant review collection, annotation, and topic analysis for COMP 570, covering Google Maps, Uber Eats, and DoorDash in Montréal.
 
 ## Setup
 
@@ -20,8 +20,6 @@ conda activate restaurant-reviews
 python -m pip install -r requirements.txt
 ```
 
-`pandas` supports restaurant filtering and sampling. `openpyxl` reads the manually corrected Excel workbooks.
-
 ## Project 1: Data Collection
 
 ### Data directories
@@ -31,7 +29,12 @@ data/
 ├── raw/                    # Review CSV files before field standardization
 ├── manual_corrections/     # Excel workbooks used for manual review and corrections
 ├── unified/                # Standardized review CSV exports
-└── restaurant_selection/   # Restaurant source, filtering, and sampling files
+├── restaurant_selection/   # Restaurant source, filtering, and sampling files
+├── merged_reviews.csv      # Combined standardized reviews
+└── annotation/
+    ├── xlsx/               # Manual annotation and adjudication workbooks
+    ├── csv/                # Annotation exports and merged double annotations
+    └── final/              # Final annotation dataset
 ```
 
 `restaurant_selection/` contains `businesses.csv`, `filtered_restaurants.csv`, `missing.csv`, `out_dated.csv`, and `sampled.csv`.
@@ -152,59 +155,97 @@ are not converted to an arbitrary numeric scale.
 
 ## Project 2: Annotation and Analysis
 
-### Sampling
+Follow the [annotation codebook](docs/annotation_codebook/annotation_codebook_v1.md).
+Each review receives one of eight topics. Run commands from the project root.
 
-Run from the project root to initialize the annotation files:
+### 1. Initialize annotation workbooks
 
 ```bash
 python scripts/sample_annotation.py
 ```
 
-Sampling creates only Excel workbooks in `data/annotation/xlsx/`. CSV files are generated after saving annotations using the conversion command below.
+Samples non-empty reviews from `data/merged_reviews.csv` with seed `570` and
+writes Excel files to `data/annotation/xlsx/`:
 
-The script samples non-empty reviews from `data/merged_reviews.csv` using seed `570`:
+| Workbook                                               | Reviews  | Purpose                                         |
+| ------------------------------------------------------ | -------- | ----------------------------------------------- |
+| `open_coding.xlsx`                                     | 140      | Develop topics and assign final labels          |
+| `double_annotation_1.xlsx`, `double_annotation_2.xlsx` | 150 each | Two independent annotations of the same reviews |
+| `single_annotation.xlsx`                               | 318      | Annotate the remaining reviews                  |
 
-| File name                                     | Reviews  | Purpose                                               |
-| --------------------------------------------- | -------- | ----------------------------------------------------- |
-| `open_coding`                                 | 140      | Topic development and final topic annotation          |
-| `double_annotation_1` / `double_annotation_2` | 150 each | Same reviews, independently labeled by two annotators |
-| `single_annotation`                           | 318      | Remaining reviews                                     |
+The three review sets do not overlap. **Run sampling only for initialization;
+it overwrites existing workbooks.**
 
-The open-coding, double-annotation, and single-annotation sets do not overlap.
-**Run sampling only for initialization: it overwrites codes and annotations in Excel.**
+### 2. Annotate and export CSV
 
-```text
-data/annotation/
-├── xlsx/    # Excel workbooks for annotation
-└── csv/     # Matching CSV files for analysis
-```
+Edit the Excel workbooks, select one `annotation` topic per review, and save.
 
-### Annotate in Excel
+Keep `initial_code` in the open-coding workbook. Double annotators work independently without viewing each other's labels.
 
-Open your assigned workbook from `data/annotation/xlsx/`, for example on macOS:
-
-```bash
-open data/annotation/xlsx/open_coding.xlsx
-```
-
-Keep the existing `initial_code` column in open coding. Select exactly one topic from the `annotation` dropdown, following the [annotation codebook](docs/annotation_codebook/annotation_codebook_v1.md).
-
-Double annotators work independently without viewing each other's labels.
-
-### Save Excel and update CSV
-
-After saving your Excel changes, update all matching CSVs in `data/annotation/csv/`:
-
-```bash
-python scripts/annotation_formats.py excel-to-csv
-```
-
-To update only one file:
+Convert a completed workbook:
 
 ```bash
 python scripts/annotation_formats.py excel-to-csv data/annotation/xlsx/open_coding.xlsx
 ```
 
-All cells must be non-empty, and `annotation` must match one of the eight topics. Invalid data stops conversion with a file/row/field error; the failing CSV is not overwritten.
+CSV files are saved to `data/annotation/csv/`. The converter rejects empty cells and invalid topics in `annotation` or `adjudication`.
 
-Excel workbooks are the main annotation files; CSVs are for analysis. The converter also supports `csv-to-excel` and custom `--input-dir` / `--output-dir` folders.
+Omit the filename to convert all workbooks, or use `--output PATH` to specify an output file for one input. It also supports `csv-to-excel`.
+
+### 3. Calculate agreement
+
+```bash
+python scripts/double_annotation_agreement.py
+```
+
+Exports both annotators' Excel files to `data/annotation/csv/` and joins them
+by `review_id` into `merged_double_annotations.csv`.
+Agreement is calculated **before adjudication**:
+
+- Raw percentage agreement, Cohen's kappa, and nominal Krippendorff's alpha.
+- Overall multiclass and per-topic one-vs-rest results.
+- Alpha's 95% bootstrap confidence interval using 5,000 paired-review resamples.
+
+Output: `results/double_annotation/agreement_metrics.csv`.
+
+### 4. Resolve disagreements
+
+```bash
+python scripts/double_annotation_adjudication.py
+```
+
+Creates `data/annotation/xlsx/double_annotation_disagreements.xlsx`.
+
+Fill in `adjudication` using the 8 topics dropdown and explain each decision in `reasons`. **Do not rerun the export after editing; it clears those fields.**
+
+Save the workbook, then export the completed decisions:
+
+```bash
+python scripts/annotation_formats.py excel-to-csv data/annotation/xlsx/double_annotation_disagreements.xlsx
+```
+
+### 5. Merge final annotations
+
+```bash
+python scripts/finalize_annotations.py
+```
+
+Combines open coding, double annotation, and single annotation. Agreed labels are retained; disagreements are replaced by `adjudication`, matched by `review_id`. Complete and export all labels and decisions before running.
+
+Output: `data/annotation/final/final_annotations.csv` with 608 reviews and
+four columns: `review_id`, `platform`, `review`, `annotation`.
+Original independent labels and adjudication reasons remain in the source files.
+
+### 6. Extract topic keywords
+
+```bash
+python scripts/topic_characterization.py
+```
+
+Combines reviews within each topic into one document, removes English stop
+words, and computes TF-IDF across the 8 topic documents. Prints the ten
+highest-scoring words per topic and saves
+`results/annotation_analysis/topic_tfidf.csv`.
+
+Columns: `topic`, `rank`, `word`, `tfidf_score`.
+Use `--output PATH` to choose another CSV location.
