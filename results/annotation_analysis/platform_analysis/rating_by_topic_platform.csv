@@ -1,0 +1,24 @@
+﻿platform,topic,n,small_sample,share_Loved,share_Liked,share_Didn't like,mean_stars,ci_low,ci_high
+DoorDash,Food & Beverage Quality,55,False,0.6182,0.0727,0.3091,,,
+DoorDash,Order Fulfillment & Accuracy,3,True,0.0000,0.0000,1.0000,,,
+DoorDash,Other / Unspecified,6,True,0.8333,0.1667,0.0000,,,
+DoorDash,Portion Size & Quantity,8,True,0.2500,0.3750,0.3750,,,
+DoorDash,Price & Value,14,False,0.3571,0.0714,0.5714,,,
+DoorDash,Service Quality,1,True,1.0000,0.0000,0.0000,,,
+DoorDash,Speed & Timeliness,3,True,0.6667,0.0000,0.3333,,,
+Google Maps,Environment,23,False,,,,4.6957,4.3478,5.0000
+Google Maps,Food & Beverage Quality,101,False,,,,3.8911,3.5644,4.2079
+Google Maps,Order Fulfillment & Accuracy,19,False,,,,2.2632,1.5789,3.0000
+Google Maps,Other / Unspecified,16,False,,,,4.6250,4.0000,5.0000
+Google Maps,Portion Size & Quantity,15,False,,,,4.0000,3.2650,4.6000
+Google Maps,Price & Value,20,False,,,,3.1500,2.3500,3.9500
+Google Maps,Service Quality,89,False,,,,3.9551,3.6180,4.2809
+Google Maps,Speed & Timeliness,16,False,,,,3.0625,2.3125,3.8125
+Uber Eats,Environment,3,True,,,,5.0000,5.0000,5.0000
+Uber Eats,Food & Beverage Quality,109,False,,,,5.0000,5.0000,5.0000
+Uber Eats,Order Fulfillment & Accuracy,17,False,,,,5.0000,5.0000,5.0000
+Uber Eats,Other / Unspecified,40,False,,,,5.0000,5.0000,5.0000
+Uber Eats,Portion Size & Quantity,10,False,,,,5.0000,5.0000,5.0000
+Uber Eats,Price & Value,8,True,,,,5.0000,5.0000,5.0000
+Uber Eats,Service Quality,21,False,,,,5.0000,5.0000,5.0000
+Uber Eats,Speed & Timeliness,11,False,,,,5.0000,5.0000,5.0000

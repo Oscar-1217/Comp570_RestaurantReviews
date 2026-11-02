@@ -252,3 +252,60 @@ highest-scoring words per topic and saves
 
 Columns: `topic`, `rank`, `word`, `tfidf_score`.
 Use `--output PATH` to choose another CSV location.
+
+### 7. Compare topics across platforms
+
+```bash
+python scripts/platform_analysis.py
+```
+
+Joins `final_annotations.csv` to `merged_reviews.csv` by review ID and saves
+four tables to `results/annotation_analysis/platform_analysis/`:
+
+| File                           | Contents                                                                                                                                  |
+| ------------------------------ | ----------------------------------------------------------------------------------------------------------------------------------------- |
+| `topic_by_platform.csv`        | Topic counts and shares per platform with 95% CIs from 5,000 bootstrap resamples of restaurants.                                          |
+| `rating_by_topic_platform.csv` | Mean stars with 95% bootstrap CIs (Google Maps, Uber Eats) or label shares (DoorDash) per topic; cells with fewer than 10 reviews flagged. |
+| `platform_summary.csv`         | Reviews, restaurants, review length, share positive, and share of Other and Food topics per platform.                                     |
+
+Also runs a permutation test of whether the topic mix differs across
+platforms. Platform labels are shuffled within each restaurant, so the
+restaurant is held constant. The result is printed and saved to
+`platform_permutation_test.csv`. Use `--output DIR` to choose another folder.
+See [docs/platform_analysis.md](docs/platform_analysis.md) for the method and
+every output column.
+
+### 8. Evaluate an LLM annotator
+
+```bash
+export GEMINI_API_KEY=...   # PowerShell: $env:GEMINI_API_KEY = "..."
+python scripts/llm_evaluation.py
+```
+
+Labels all 150 double-annotated reviews with Gemini 2.5 Flash-Lite, called
+through Google's OpenAI-compatible endpoint with the `openai` package, using codebook
+v2 as the prompt, and compares the answers with the adjudicated gold labels
+from `final_annotations.csv`. The model receives only the codebook and the
+review text, never a human or gold label. Seven reviews are quoted or
+paraphrased as examples in codebook v2, so the prompt reveals their answers;
+they are kept but flagged, and agreement is also reported without them. The
+list and reasons are in `QUOTED_IN_CODEBOOK` in the script.
+
+Results are saved to `results/annotation_analysis/llm_evaluation/`:
+
+| File                        | Contents                                                                                                    |
+| --------------------------- | ----------------------------------------------------------------------------------------------------------- |
+| `llm_prompt.txt`            | The exact prompt sent with every review.                                                                    |
+| `llm_raw_answers.csv`       | The model's answer and exact model version for each review.                                                 |
+| `llm_annotations.csv`       | Both human labels, the gold label, the LLM label, whether the LLM matched gold, and the codebook-quote flag. |
+| `llm_agreement_metrics.csv` | Agreement statistics as for the human annotators: LLM vs gold overall (also without quoted reviews) and per topic, plus human-vs-human and LLM-vs-each-annotator on the same reviews. |
+| `llm_confusion_matrix.csv`  | Gold labels (rows) against LLM labels (columns).                                                            |
+| `llm_topic_errors.csv`      | Per-topic counts, precision, and recall.                                                                    |
+| `llm_error_breakdown.csv`   | LLM accuracy by platform, by whether the two humans agreed, and by whether the codebook quotes the review.  |
+| `llm_quoted_reviews.csv`    | Reviews quoted in codebook v2 and where.                                                                    |
+
+Answers are saved after each review. Rerunning skips reviews already in
+`llm_raw_answers.csv`; delete that file to annotate again, for example with
+another model. Use `--model NAME` to choose another Gemini model (default
+`gemini-2.5-flash-lite`) and
+`--output DIR` to choose another folder.

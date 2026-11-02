@@ -1,0 +1,9 @@
+﻿gold,Food & Beverage Quality,Portion Size & Quantity,Service Quality,Speed & Timeliness,Price & Value,Order Fulfillment & Accuracy,Environment,Other / Unspecified
+Food & Beverage Quality,81,0,1,0,0,1,1,0
+Portion Size & Quantity,2,4,0,0,0,0,0,0
+Service Quality,5,0,14,0,0,1,1,0
+Speed & Timeliness,0,0,4,3,0,0,0,0
+Price & Value,4,0,0,0,6,0,0,0
+Order Fulfillment & Accuracy,0,1,0,0,0,2,0,0
+Environment,0,0,0,0,0,0,2,0
+Other / Unspecified,0,0,0,0,0,0,0,17

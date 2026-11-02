@@ -1,0 +1,151 @@
+﻿review_id,llm,model_version
+GM43_001,Food & Beverage Quality,gemini-2.5-flash-lite
+GM51_003,Service Quality,gemini-2.5-flash-lite
+GM40_002,Environment,gemini-2.5-flash-lite
+GM02_003,Food & Beverage Quality,gemini-2.5-flash-lite
+GM48_002,Food & Beverage Quality,gemini-2.5-flash-lite
+GM32_003,Service Quality,gemini-2.5-flash-lite
+GM57_005,Food & Beverage Quality,gemini-2.5-flash-lite
+GM41_005,Food & Beverage Quality,gemini-2.5-flash-lite
+GM53_001,Food & Beverage Quality,gemini-2.5-flash-lite
+GM17_005,Other / Unspecified,gemini-2.5-flash-lite
+GM13_003,Food & Beverage Quality,gemini-2.5-flash-lite
+GM35_002,Service Quality,gemini-2.5-flash-lite
+GM07_001,Food & Beverage Quality,gemini-2.5-flash-lite
+GM59_005,Food & Beverage Quality,gemini-2.5-flash-lite
+GM53_003,Food & Beverage Quality,gemini-2.5-flash-lite
+GM41_001,Service Quality,gemini-2.5-flash-lite
+GM28_003,Other / Unspecified,gemini-2.5-flash-lite
+GM16_001,Speed & Timeliness,gemini-2.5-flash-lite
+GM11_004,Price & Value,gemini-2.5-flash-lite
+GM18_001,Environment,gemini-2.5-flash-lite
+GM56_002,Environment,gemini-2.5-flash-lite
+GM17_003,Food & Beverage Quality,gemini-2.5-flash-lite
+GM41_003,Service Quality,gemini-2.5-flash-lite
+GM49_004,Food & Beverage Quality,gemini-2.5-flash-lite
+GM25_003,Service Quality,gemini-2.5-flash-lite
+GM18_002,Food & Beverage Quality,gemini-2.5-flash-lite
+GM09_002,Environment,gemini-2.5-flash-lite
+GM31_002,Food & Beverage Quality,gemini-2.5-flash-lite
+GM32_005,Food & Beverage Quality,gemini-2.5-flash-lite
+GM18_005,Food & Beverage Quality,gemini-2.5-flash-lite
+GM12_003,Service Quality,gemini-2.5-flash-lite
+GM14_004,Service Quality,gemini-2.5-flash-lite
+GM19_003,Other / Unspecified,gemini-2.5-flash-lite
+GM05_003,Service Quality,gemini-2.5-flash-lite
+GM53_005,Food & Beverage Quality,gemini-2.5-flash-lite
+GM37_004,Food & Beverage Quality,gemini-2.5-flash-lite
+GM47_001,Food & Beverage Quality,gemini-2.5-flash-lite
+GM25_002,Service Quality,gemini-2.5-flash-lite
+GM07_004,Service Quality,gemini-2.5-flash-lite
+GM39_004,Food & Beverage Quality,gemini-2.5-flash-lite
+GM06_005,Price & Value,gemini-2.5-flash-lite
+GM10_003,Food & Beverage Quality,gemini-2.5-flash-lite
+GM38_002,Order Fulfillment & Accuracy,gemini-2.5-flash-lite
+GM11_001,Service Quality,gemini-2.5-flash-lite
+GM18_003,Service Quality,gemini-2.5-flash-lite
+GM01_003,Food & Beverage Quality,gemini-2.5-flash-lite
+GM22_004,Food & Beverage Quality,gemini-2.5-flash-lite
+GM36_003,Food & Beverage Quality,gemini-2.5-flash-lite
+GM40_005,Other / Unspecified,gemini-2.5-flash-lite
+GM04_001,Service Quality,gemini-2.5-flash-lite
+UE38_004,Food & Beverage Quality,gemini-2.5-flash-lite
+UE04_002,Service Quality,gemini-2.5-flash-lite
+UE25_001,Food & Beverage Quality,gemini-2.5-flash-lite
+UE12_002,Food & Beverage Quality,gemini-2.5-flash-lite
+UE38_003,Food & Beverage Quality,gemini-2.5-flash-lite
+UE60_001,Speed & Timeliness,gemini-2.5-flash-lite
+UE03_003,Other / Unspecified,gemini-2.5-flash-lite
+UE27_001,Food & Beverage Quality,gemini-2.5-flash-lite
+UE56_004,Food & Beverage Quality,gemini-2.5-flash-lite
+UE41_001,Food & Beverage Quality,gemini-2.5-flash-lite
+UE43_004,Food & Beverage Quality,gemini-2.5-flash-lite
+UE49_004,Food & Beverage Quality,gemini-2.5-flash-lite
+UE09_003,Food & Beverage Quality,gemini-2.5-flash-lite
+UE18_003,Other / Unspecified,gemini-2.5-flash-lite
+UE26_001,Food & Beverage Quality,gemini-2.5-flash-lite
+UE36_005,Portion Size & Quantity,gemini-2.5-flash-lite
+UE16_005,Other / Unspecified,gemini-2.5-flash-lite
+UE17_001,Food & Beverage Quality,gemini-2.5-flash-lite
+UE54_004,Food & Beverage Quality,gemini-2.5-flash-lite
+UE09_002,Food & Beverage Quality,gemini-2.5-flash-lite
+UE37_001,Food & Beverage Quality,gemini-2.5-flash-lite
+UE17_004,Other / Unspecified,gemini-2.5-flash-lite
+UE06_002,Other / Unspecified,gemini-2.5-flash-lite
+UE15_003,Food & Beverage Quality,gemini-2.5-flash-lite
+UE39_001,Food & Beverage Quality,gemini-2.5-flash-lite
+UE34_001,Food & Beverage Quality,gemini-2.5-flash-lite
+UE20_005,Food & Beverage Quality,gemini-2.5-flash-lite
+UE30_003,Order Fulfillment & Accuracy,gemini-2.5-flash-lite
+UE41_004,Food & Beverage Quality,gemini-2.5-flash-lite
+UE01_004,Other / Unspecified,gemini-2.5-flash-lite
+UE21_001,Food & Beverage Quality,gemini-2.5-flash-lite
+UE46_005,Food & Beverage Quality,gemini-2.5-flash-lite
+UE12_005,Order Fulfillment & Accuracy,gemini-2.5-flash-lite
+UE43_002,Other / Unspecified,gemini-2.5-flash-lite
+UE56_005,Other / Unspecified,gemini-2.5-flash-lite
+UE21_003,Food & Beverage Quality,gemini-2.5-flash-lite
+UE29_001,Other / Unspecified,gemini-2.5-flash-lite
+UE13_004,Speed & Timeliness,gemini-2.5-flash-lite
+UE43_005,Food & Beverage Quality,gemini-2.5-flash-lite
+UE28_001,Other / Unspecified,gemini-2.5-flash-lite
+UE29_003,Food & Beverage Quality,gemini-2.5-flash-lite
+UE14_002,Service Quality,gemini-2.5-flash-lite
+UE28_004,Price & Value,gemini-2.5-flash-lite
+UE13_003,Food & Beverage Quality,gemini-2.5-flash-lite
+UE46_002,Food & Beverage Quality,gemini-2.5-flash-lite
+UE53_004,Food & Beverage Quality,gemini-2.5-flash-lite
+UE33_003,Service Quality,gemini-2.5-flash-lite
+UE58_001,Other / Unspecified,gemini-2.5-flash-lite
+UE56_001,Food & Beverage Quality,gemini-2.5-flash-lite
+UE07_001,Food & Beverage Quality,gemini-2.5-flash-lite
+DD07_003,Price & Value,gemini-2.5-flash-lite
+DD09_005,Food & Beverage Quality,gemini-2.5-flash-lite
+DD60_001,Food & Beverage Quality,gemini-2.5-flash-lite
+DD37_004,Service Quality,gemini-2.5-flash-lite
+DD39_003,Food & Beverage Quality,gemini-2.5-flash-lite
+DD03_001,Portion Size & Quantity,gemini-2.5-flash-lite
+DD36_001,Other / Unspecified,gemini-2.5-flash-lite
+DD45_003,Food & Beverage Quality,gemini-2.5-flash-lite
+DD07_002,Food & Beverage Quality,gemini-2.5-flash-lite
+DD13_001,Food & Beverage Quality,gemini-2.5-flash-lite
+DD29_002,Food & Beverage Quality,gemini-2.5-flash-lite
+DD13_004,Food & Beverage Quality,gemini-2.5-flash-lite
+DD54_001,Food & Beverage Quality,gemini-2.5-flash-lite
+DD13_003,Food & Beverage Quality,gemini-2.5-flash-lite
+DD53_002,Food & Beverage Quality,gemini-2.5-flash-lite
+DD41_002,Food & Beverage Quality,gemini-2.5-flash-lite
+DD45_001,Price & Value,gemini-2.5-flash-lite
+DD29_001,Food & Beverage Quality,gemini-2.5-flash-lite
+DD21_002,Food & Beverage Quality,gemini-2.5-flash-lite
+DD07_005,Food & Beverage Quality,gemini-2.5-flash-lite
+DD37_002,Food & Beverage Quality,gemini-2.5-flash-lite
+DD03_003,Food & Beverage Quality,gemini-2.5-flash-lite
+DD09_003,Food & Beverage Quality,gemini-2.5-flash-lite
+DD55_002,Food & Beverage Quality,gemini-2.5-flash-lite
+DD25_002,Food & Beverage Quality,gemini-2.5-flash-lite
+DD17_002,Portion Size & Quantity,gemini-2.5-flash-lite
+DD22_004,Food & Beverage Quality,gemini-2.5-flash-lite
+DD33_001,Portion Size & Quantity,gemini-2.5-flash-lite
+DD19_002,Food & Beverage Quality,gemini-2.5-flash-lite
+DD38_001,Food & Beverage Quality,gemini-2.5-flash-lite
+DD41_003,Food & Beverage Quality,gemini-2.5-flash-lite
+DD07_004,Food & Beverage Quality,gemini-2.5-flash-lite
+DD53_001,Food & Beverage Quality,gemini-2.5-flash-lite
+DD03_002,Order Fulfillment & Accuracy,gemini-2.5-flash-lite
+DD52_001,Food & Beverage Quality,gemini-2.5-flash-lite
+DD43_002,Other / Unspecified,gemini-2.5-flash-lite
+DD29_005,Food & Beverage Quality,gemini-2.5-flash-lite
+DD16_005,Service Quality,gemini-2.5-flash-lite
+DD51_002,Food & Beverage Quality,gemini-2.5-flash-lite
+DD36_002,Price & Value,gemini-2.5-flash-lite
+DD22_002,Food & Beverage Quality,gemini-2.5-flash-lite
+DD48_001,Food & Beverage Quality,gemini-2.5-flash-lite
+DD09_002,Food & Beverage Quality,gemini-2.5-flash-lite
+DD21_001,Food & Beverage Quality,gemini-2.5-flash-lite
+DD45_004,Portion Size & Quantity,gemini-2.5-flash-lite
+DD05_004,Food & Beverage Quality,gemini-2.5-flash-lite
+DD16_001,Food & Beverage Quality,gemini-2.5-flash-lite
+DD22_005,Food & Beverage Quality,gemini-2.5-flash-lite
+DD13_002,Food & Beverage Quality,gemini-2.5-flash-lite
+DD22_001,Food & Beverage Quality,gemini-2.5-flash-lite

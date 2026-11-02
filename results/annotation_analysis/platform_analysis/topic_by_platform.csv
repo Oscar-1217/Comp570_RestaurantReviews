@@ -1,0 +1,25 @@
+﻿platform,topic,n,platform_total,share,ci_low,ci_high
+DoorDash,Environment,0,90,0.0000,0.0000,0.0000
+DoorDash,Food & Beverage Quality,55,90,0.6111,0.5000,0.7317
+DoorDash,Order Fulfillment & Accuracy,3,90,0.0333,0.0000,0.0761
+DoorDash,Other / Unspecified,6,90,0.0667,0.0141,0.1294
+DoorDash,Portion Size & Quantity,8,90,0.0889,0.0395,0.1412
+DoorDash,Price & Value,14,90,0.1556,0.0722,0.2393
+DoorDash,Service Quality,1,90,0.0111,0.0000,0.0395
+DoorDash,Speed & Timeliness,3,90,0.0333,0.0000,0.0851
+Google Maps,Environment,23,299,0.0769,0.0436,0.1133
+Google Maps,Food & Beverage Quality,101,299,0.3378,0.2800,0.3960
+Google Maps,Order Fulfillment & Accuracy,19,299,0.0635,0.0367,0.0967
+Google Maps,Other / Unspecified,16,299,0.0535,0.0269,0.0833
+Google Maps,Portion Size & Quantity,15,299,0.0502,0.0268,0.0767
+Google Maps,Price & Value,20,299,0.0669,0.0400,0.0967
+Google Maps,Service Quality,89,299,0.2977,0.2400,0.3579
+Google Maps,Speed & Timeliness,16,299,0.0535,0.0301,0.0800
+Uber Eats,Environment,3,219,0.0137,0.0000,0.0300
+Uber Eats,Food & Beverage Quality,109,219,0.4977,0.4219,0.5766
+Uber Eats,Order Fulfillment & Accuracy,17,219,0.0776,0.0390,0.1226
+Uber Eats,Other / Unspecified,40,219,0.1826,0.1304,0.2377
+Uber Eats,Portion Size & Quantity,10,219,0.0457,0.0180,0.0796
+Uber Eats,Price & Value,8,219,0.0365,0.0140,0.0622
+Uber Eats,Service Quality,21,219,0.0959,0.0573,0.1415
+Uber Eats,Speed & Timeliness,11,219,0.0502,0.0226,0.0825

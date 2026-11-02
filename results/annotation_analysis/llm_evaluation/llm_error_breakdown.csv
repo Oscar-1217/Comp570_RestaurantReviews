@@ -1,0 +1,8 @@
+﻿group,value,n,llm_accuracy
+platform,DoorDash,50,0.8400
+platform,Google Maps,50,0.8200
+platform,Uber Eats,50,0.9200
+humans_agreed,False,10,0.9000
+humans_agreed,True,140,0.8571
+quoted_in_codebook,False,143,0.8531
+quoted_in_codebook,True,7,1.0000
