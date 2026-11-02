@@ -155,7 +155,7 @@ are not converted to an arbitrary numeric scale.
 
 ## Project 2: Annotation and Analysis
 
-Follow the [annotation codebook](docs/annotation_codebook/annotation_codebook_v1.md).
+For subsequent annotation, follow the [annotation codebook v2](docs/annotation_codebook/annotation_codebook_v2.md).
 Each review receives one of eight topics. Run commands from the project root.
 
 ### 1. Initialize annotation workbooks
@@ -200,7 +200,10 @@ python scripts/double_annotation_agreement.py
 
 Exports both annotators' Excel files to `data/annotation/csv/` and joins them
 by `review_id` into `merged_double_annotations.csv`.
-Agreement is calculated **before adjudication**:
+The existing agreement metrics are based on independent annotations made using
+[codebook v1](docs/annotation_codebook/annotation_codebook_v1.md). Version 2 clarifies
+boundaries after adjudication; the existing labels and metrics have not been
+regenerated under v2. Agreement is calculated **before adjudication**:
 
 - Raw percentage agreement, Cohen's kappa, and nominal Krippendorff's alpha.
 - Overall multiclass and per-topic one-vs-rest results.
