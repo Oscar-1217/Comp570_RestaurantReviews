@@ -11,7 +11,8 @@ PROJECT_FOLDER = Path(__file__).resolve().parents[1]
 # Folder containing the two Excel files.
 INPUT_FOLDER = PROJECT_FOLDER / "data" / "annotation" / "xlsx"
 
-# Folder where the new CSV files will be saved.
+# Annotation data and calculated metrics are saved separately.
+ANNOTATION_FOLDER = PROJECT_FOLDER / "data" / "annotation" / "csv"
 OUTPUT_FOLDER = PROJECT_FOLDER / "results" / "double_annotation"
 
 BOOTSTRAP_SAMPLES = 5000
@@ -217,13 +218,14 @@ def calculate_and_save_metrics(merged_csv_file, metrics_csv_file):
 def main():
     # Create the output folder if it does not already exist.
     OUTPUT_FOLDER.mkdir(parents=True, exist_ok=True)
+    ANNOTATION_FOLDER.mkdir(parents=True, exist_ok=True)
 
     first_excel_file = INPUT_FOLDER / "double_annotation_1.xlsx"
     second_excel_file = INPUT_FOLDER / "double_annotation_2.xlsx"
 
-    first_csv_file = OUTPUT_FOLDER / "double_annotation_1.csv"
-    second_csv_file = OUTPUT_FOLDER / "double_annotation_2.csv"
-    merged_csv_file = OUTPUT_FOLDER / "merged_double_annotations.csv"
+    first_csv_file = ANNOTATION_FOLDER / "double_annotation_1.csv"
+    second_csv_file = ANNOTATION_FOLDER / "double_annotation_2.csv"
+    merged_csv_file = ANNOTATION_FOLDER / "merged_double_annotations.csv"
     metrics_csv_file = OUTPUT_FOLDER / "agreement_metrics.csv"
 
     excel_to_csv(first_excel_file, first_csv_file)
